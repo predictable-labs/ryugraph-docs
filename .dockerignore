@@ -1,0 +1,9 @@
+dist
+node_modules
+.astro
+.github
+.vscode
+CNAME
+compose.yml
+Dockerfile
+README.md
