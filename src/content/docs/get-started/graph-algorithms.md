@@ -101,7 +101,7 @@ Merged 5657 mentorship relationships into the database
 The resulting graph can be visualized using [Kuzu Explorer](/kuzu/docs/visualization/kuzu-explorer),
 and shows rich connections between scholars who mentored one another.
 
-<img src="/img/graph-algorithms/mentorship-graph.png/" />
+<img src="/kuzu/docs/img/graph-algorithms/mentorship-graph.png" />
 
 Now that you've loaded the mentorship graph, you're ready to run graph algorithms on it!
 
@@ -212,7 +212,7 @@ RETURN *
 LIMIT 10;
 ```
 
-<img src="/img/graph-algorithms/pagerank-result.png/" />
+<img src="/kuzu/docs/img/graph-algorithms/pagerank-result.png" />
 
 Adam Riess, who has the highest PageRank score, has notable academic ancestors such as Kip Thorne,
 John Wheeler, Niels Bohr, going all the way back to Ernest Rutherford and J.J. Thomson!

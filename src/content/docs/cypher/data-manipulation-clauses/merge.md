@@ -3,7 +3,7 @@ title: Merge
 description: Match existing pattern or, if not present, create the pattern.
 ---
 
-![](/img/running-example.png/)
+![](/kuzu/docs/img/running-example.png)
 
 The `MERGE` clause tries to match the query pattern in the database or, if not present, create the pattern in the database. `MERGE <pattern>` can be interpreted as `If MATCH <pattern> then RETURN <pattern> ELSE CREATE <pattern>`. Note that there is no notion of partially matching the pattern and creating the remaining parts. That is, either the whole pattern is matched or the whole pattern is created.
 
