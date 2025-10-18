@@ -4,10 +4,10 @@ description: MATCH is the clause where you define a graph pattern, i.e., a join 
 ---
 
 MATCH is the clause where you define a "graph pattern", i.e., a join of node or relationship records,
-to find in the database[^1]. MATCH is often accompanied by [WHERE](/kuzu/docs/cypher/query-clauses/where) (equivalent to SQL's WHERE clause)
+to find in the database[^1]. MATCH is often accompanied by [WHERE](/kuzu/docs/cypher/query-clauses/where/) (equivalent to SQL's WHERE clause)
 to define more predicates on the patterns that are matched.
 
-You can find the example dataset for this guide [here](/kuzu/docs/cypher/query-clauses/example-database).
+You can find the example dataset for this guide [here](/kuzu/docs/cypher/query-clauses/example-database/).
 
 ## Match nodes
 
@@ -230,7 +230,7 @@ in the pattern*. In the above query `a` and `c`'s labels are defined on the firs
 so you don't have to specify them on the right path (though you still can).
 
 ### Equality predicates on node/relationship properties
-The [WHERE](/kuzu/docs/cypher/query-clauses/where) clause is the main clause to specify arbitrary predicates on the nodes and relationships in your patterns (e.g., `a.age < b.age` in where `a` and `b` bind to `User` nodes). 
+The [WHERE](/kuzu/docs/cypher/query-clauses/where/) clause is the main clause to specify arbitrary predicates on the nodes and relationships in your patterns (e.g., `a.age < b.age` in where `a` and `b` bind to `User` nodes). 
 As a syntactic sugar, Cypher allows *equality predicates* to be matched on
 nodes and edges using the `{prop1 : value1, prop2 : value2, ...}` syntax. For example: 
 
@@ -674,7 +674,7 @@ RETURN nodes(p), (rels(p)[1]).since AS since;
 │ [{_ID: 0:0, _LABEL: User, name: Adam, age: 30},{_ID: 0:2, _LABEL: User, name:...    │ 2020    │
 └─────────────────────────────────────────────────────────────────────────────────────┴─────────┘
 ```
-More recursive relationship functions can be found [here](/kuzu/docs/cypher/expressions/recursive-rel-functions).
+More recursive relationship functions can be found [here](/kuzu/docs/cypher/expressions/recursive-rel-functions/).
 
 [^1]: `MATCH` is similar to the `FROM` clause of SQL, where the list of tables that need to be joined are specified. 
 [^2]: Max number of hop will be set to 30 if omitted. You can change the configuration through `SET` statement.

@@ -132,7 +132,7 @@ that opens the `example.kuzu` database. Within this process, you can create mult
 can execute queries that can read and write to the database, which will be handled safely
 by Kuzu's transaction manager. Pictorially, this scenario looks as follows:
 
-<img src="/img/concurrency/kuzu-concurrency-1.svg" width="400"/>
+<img src="/img/concurrency/kuzu-concurrency-1.svg/" width="400"/>
 
 For simplicity, in the above image queries
 from `conn1` and `conn2` are executed sequentially but they could be running concurrently as well.
@@ -146,7 +146,7 @@ Since the connections and queries are read-only, none of the queries can change 
 Therefore, even though the queries are coming
 from connections from different Database objects, this is safe and allowed.
 
-<img src="/img/concurrency/kuzu-concurrency-2.svg" />
+<img src="/img/concurrency/kuzu-concurrency-2.svg/" />
 
 If you're interested in running multiple processes that can read and write to the same database, see the next section.
 
@@ -170,7 +170,7 @@ one process that creates a `READ_WRITE` Database object. To enable you to get up
 we provide a REST-style [Kuzu API server](https://github.com/kuzudb/api-server) powered by Express.js.
 Pictorially, this design pattern looks as follows:
 
-<img src="/img/concurrency/kuzu-concurrency-3.svg" />
+<img src="/img/concurrency/kuzu-concurrency-3.svg/" />
 
 :::caution[Note]
 There are potential performance implications of executing queries via a REST API server, because the HTTP

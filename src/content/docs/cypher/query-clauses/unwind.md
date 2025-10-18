@@ -8,7 +8,7 @@ into a table `T` with `k` elements.
 When using `UNWIND`, you need to specify an alias to refer to the elements
 of the exploded list, i.e., `T`.
 
-We will use the example database for demonstration, whose schema and data import commands are given [here](/kuzu/docs/cypher/query-clauses/example-database).
+We will use the example database for demonstration, whose schema and data import commands are given [here](/kuzu/docs/cypher/query-clauses/example-database/).
 
 For example, the following explodes a list of strings into multiple rows and returns its individual elements:
 

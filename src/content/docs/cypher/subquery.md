@@ -4,7 +4,7 @@ description: "Use EXISTS and COUNT subqueries to check patterns and aggregate re
 ---
 
 A subquery is a query that's called from an enclosing outer query, and executes within its own scope.
-It is defined in Cypher within curly braces `{}`, and unlike [DDL subqueries](/kuzu/docs/import/copy-from-subquery), a Cypher subquery
+It is defined in Cypher within curly braces `{}`, and unlike [DDL subqueries](/kuzu/docs/import/copy-from-subquery/), a Cypher subquery
 cannot contain a `RETURN` clause. The supported subqueries in Kuzu's implementation of openCypher are listed below.
 
 ## EXISTS

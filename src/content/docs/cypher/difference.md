@@ -11,7 +11,7 @@ in this section. Note that as far as possible, Kuzu tries to follow openCypher's
 Unlike Neo4j, Kuzu requires a schema to be defined before any data can be inserted into the database
 (we call this the "structured property graph model"). The schema provides a logical grouping of node and
 relationship tables, along with their associated properties and data types that define the structure of
-the graph database. See our [DDL](/kuzu/docs/cypher/data-definition/create-table) docs for more information. 
+the graph database. See our [DDL](/kuzu/docs/cypher/data-definition/create-table/) docs for more information. 
 
 ## Clauses
 
@@ -47,7 +47,7 @@ Kuzu also extends Neo4j's variable length to support filter inside the variable 
 
 To run algorithms like (all) shortest path, simply add `SHORTEST` or `ALL SHORTEST` between the kleene star and lower bound. For example,  `MATCH (n)-[r* SHORTEST 1..10]->(m)`. It is recommended to use `SHORTEST` if paths are not needed in the use case.
 
-More information can be found in the [MATCH](/kuzu/docs/cypher/query-clauses/match) documentation page.
+More information can be found in the [MATCH](/kuzu/docs/cypher/query-clauses/match/) documentation page.
 
 ### REMOVE
 
@@ -69,7 +69,7 @@ Filter on node or relationship labels is not supported, e.g. `MATCH (n) WHERE n:
 
 ### Others
 
-Any `SHOW XXX` clauses become a function call in Kuzu. For example, `SHOW FUNCTIONS` in Neo4j is equivalent to `CALL show_functions() RETURN *` in Kuzu. For more information, see the [functions](/kuzu/docs/cypher/query-clauses/call) page.
+Any `SHOW XXX` clauses become a function call in Kuzu. For example, `SHOW FUNCTIONS` in Neo4j is equivalent to `CALL show_functions() RETURN *` in Kuzu. For more information, see the [functions](/kuzu/docs/cypher/query-clauses/call/) page.
 
 ## Subqueries
 

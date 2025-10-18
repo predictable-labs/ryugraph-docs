@@ -3,10 +3,10 @@ title: Limit
 description: LIMIT controls the number of tuples returned from a query.
 ---
 
-`LIMIT` controls the number of tuples returned from a query. It is often used within an [ORDER BY](/kuzu/docs/cypher/query-clauses/order-by)
+`LIMIT` controls the number of tuples returned from a query. It is often used within an [ORDER BY](/kuzu/docs/cypher/query-clauses/order-by/)
 clause to fetch the top-k tuples from the query result. Note that `LIMIT` accepts any expression that can be evaluated to an integer.
 
-We will use the example database for demonstration, whose schema and data import commands are given [here](/kuzu/docs/cypher/query-clauses/example-database).
+We will use the example database for demonstration, whose schema and data import commands are given [here](/kuzu/docs/cypher/query-clauses/example-database/).
 
 For example, the following query returns the three oldest users:
 

@@ -13,7 +13,7 @@ In this tutorial, we will use the following social network dataset that consists
 <LinkCard
   title="Example dataset"
   description="Social network dataset used in this tutorial"
-  href="/tutorials/example-database"
+  href="/tutorials/example-database/"
 />
 
 ## Setup
@@ -133,7 +133,7 @@ conn.execute("COPY FOLLOWS FROM './tutorial_data/relation/FOLLOWS.csv'")
 conn.execute("COPY POSTS FROM './tutorial_data/relation/POSTS.csv'")
 conn.execute("COPY LIKES FROM './tutorial_data/relation/LIKES.csv'")
 ```
-See the documentation on [importing data](/kuzu/docs/import/csv) for more details on the parameters for CSV import.
+See the documentation on [importing data](/kuzu/docs/import/csv/) for more details on the parameters for CSV import.
 
 ### Show table information
 Finally, we can print out a list of tables:
@@ -257,7 +257,7 @@ RETURN u2.username, follower_count
 We might also be interested in finding the shortest path between two users. For example, how
 many follows does it take to get from user `silentguy245` to `epicwolf202`?
 
-We can query this by using a [recursive match](/kuzu/docs/cypher/query-clauses/match) to find the shortest path length:
+We can query this by using a [recursive match](/kuzu/docs/cypher/query-clauses/match/) to find the shortest path length:
 ```cypher
 MATCH p = (u1:User)-[f:FOLLOWS* SHORTEST]->(u2:User)
 WHERE u1.username = 'silentguy245'
@@ -270,7 +270,7 @@ RETURN p
 ```
 This will return a result of the `RECURSIVE_REL` datatype, which as you can see is difficult to interpret.
 
-To make this more useful, we will collect just the usernames in the path by using a [recursive relationship function](/kuzu/docs/cypher/expressions/recursive-rel-functions).
+To make this more useful, we will collect just the usernames in the path by using a [recursive relationship function](/kuzu/docs/cypher/expressions/recursive-rel-functions/).
 ```cypher
 MATCH p = (u1:User)-[f:FOLLOWS* SHORTEST]->(u2:User)
 WHERE u1.username = 'silentguy245'

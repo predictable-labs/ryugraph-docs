@@ -85,7 +85,7 @@ RETURN y;
 
 #### `LIST` functions
 
-A full list of functions used to transform or manipulate lists can be found [here](/kuzu/docs/cypher/expressions/list-functions).
+A full list of functions used to transform or manipulate lists can be found [here](/kuzu/docs/cypher/expressions/list-functions/).
 
 ## ARRAY
 
@@ -160,4 +160,4 @@ UNWIND CAST([[1,2,3],[3],[4,5]], 'INT64[][3]') AS x UNWIND x AS y RETURN y;
 
 #### `ARRAY` functions
 
-A full list of functions used to transform or manipulate arrays can be found [here](/kuzu/docs/cypher/expressions/array-functions).
+A full list of functions used to transform or manipulate arrays can be found [here](/kuzu/docs/cypher/expressions/array-functions/).
