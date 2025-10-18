@@ -106,7 +106,7 @@ export default defineConfig({
                 },
                 {
                     tag: "script",
-                    attrs: { src: "/remove-prompt.js/", type: "text/javascript" }
+                    attrs: { src: "/kuzu/docs/remove-prompt.js", type: "text/javascript" }
                 },
 
             ],
