@@ -121,11 +121,21 @@
     });
   });
   
-  // Observe the entire document for changes
-  observer.observe(document.body, {
-    childList: true,
-    subtree: true
-  });
+  // Observe the entire document for changes (only after body is available)
+  function startObserving() {
+    if (document.body) {
+      observer.observe(document.body, {
+        childList: true,
+        subtree: true
+      });
+    }
+  }
+  
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startObserving);
+  } else {
+    startObserving();
+  }
 })();
 
 
