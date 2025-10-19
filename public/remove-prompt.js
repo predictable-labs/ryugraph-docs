@@ -104,12 +104,15 @@
       }
     });
   }
-  
-  // Process on page load
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', addDollarClass);
-  } else {
-    addDollarClass();
+
+  // Start observing
+  function startObserving() {
+    if (document.body) {
+      observer.observe(document.body, {
+        childList: true,
+        subtree: true
+      });
+    }
   }
   
   // Process when content changes (for dynamic content)
