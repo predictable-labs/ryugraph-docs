@@ -31,7 +31,7 @@ See the following link for the full documentation of the C library API.
 
 ### Using the pre-built library
 
-See [Installation](/kuzu/docs/installation/) and [Get Started](/kuzu/docs/get-started) for simple manual instructions for building with the C library.
+See [Installation](/docs/installation/) and [Get Started](/docs/get-started) for simple manual instructions for building with the C library.
 
 Alternatively, here is an example configuration for integrating the pre-built library into a CMake project (substitute `URL` and `URL_HASH` and `libkuzu.so` as appropriate for your platform).
 <Code code={CMAKE_CONTENT} lang="cmake"/>
@@ -43,7 +43,7 @@ It's recommended that you use CMake if you want to link to the kuzu static libra
 
 #### CMake
 
-The following example uses [FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html) to download and build kuzu as a dependency within a CMake project, and links it either statically or dynamically to an example executable (which can be configured with the `EXAMPLE_SHARED` option). See [Get Started](/kuzu/docs/get-started) for an example of `main.c`.
+The following example uses [FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html) to download and build kuzu as a dependency within a CMake project, and links it either statically or dynamically to an example executable (which can be configured with the `EXAMPLE_SHARED` option). See [Get Started](/docs/get-started) for an example of `main.c`.
 ```cmake
 cmake_minimum_required(VERSION 3.11)
 project(example LANGUAGES C CXX)

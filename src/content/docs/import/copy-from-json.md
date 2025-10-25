@@ -6,7 +6,7 @@ description: Bulk import data from JSON files into Kuzu node and relationship ta
 ## JSON files
 
 You can copy from JSON files directly into Kuzu using the `COPY FROM` command. To use this feature,
-you have to install the `JSON` extension using the instructions shown [here](/kuzu/docs/extensions/json).
+you have to install the `JSON` extension using the instructions shown [here](/docs/extensions/json).
 
 Consider the following JSON file:
 
@@ -71,7 +71,7 @@ CREATE NODE TABLE Person (
 COPY Person FROM 'people.json';
 ```
 
-See the [`JSON`](/kuzu/docs/extensions/json) extension documentation for more related features on working with JSON files.
+See the [`JSON`](/docs/extensions/json) extension documentation for more related features on working with JSON files.
 
 ### Import to relationship table
 
@@ -139,13 +139,13 @@ The `has_condition.json` file can then directly be copied into the relationship 
 COPY HAS_CONDITION FROM 'has_condition.json'
 ```
 
-See the [`JSON`](/kuzu/docs/extensions/json) extension documentation for more related features on working with JSON files.
+See the [`JSON`](/docs/extensions/json) extension documentation for more related features on working with JSON files.
 
 ### Ignoring erroneous rows
 
 Like for CSV files, Kuzu can skip rows when some types of errors are encountered when importing from JSON.
 However, not every error type that is skippable by the CSV reader can be skipped by the JSON reader.
-See the [Ignore erroneous rows](/kuzu/docs/import#ignore-erroneous-rows) section for more details.
+See the [Ignore erroneous rows](/docs/import#ignore-erroneous-rows) section for more details.
 
 
 

@@ -13,7 +13,7 @@ In this tutorial, we will use the following social network dataset that consists
 <LinkCard
   title="Example dataset"
   description="Social network dataset used in this tutorial"
-  href="/kuzu/docs/tutorials/example-database/"
+  href="/docs/tutorials/example-database/"
 />
 
 ## Setup
@@ -98,7 +98,7 @@ let conn = Connection::new(&db)?;
 ```
 This will create a database `social_network.kuzu` where the imported CSV data will be stored.
 
-Kuzu also supports an `in-memory` mode where the database is active only during the execution of the Rust program. For more information, refer to the example in the [create your first graph](/kuzu/docs/get-started) section.
+Kuzu also supports an `in-memory` mode where the database is active only during the execution of the Rust program. For more information, refer to the example in the [create your first graph](/docs/get-started) section.
 
 ### Define schema
 The first step in building a Kuzu graph is to define a schema. For our example dataset, we need the following node and relationships tables:
@@ -145,7 +145,7 @@ conn.query("COPY FOLLOWS FROM './tutorial_data/relation/FOLLOWS.csv'")?;
 conn.query("COPY POSTS FROM './tutorial_data/relation/POSTS.csv'")?;
 conn.query("COPY LIKES FROM './tutorial_data/relation/LIKES.csv'")?;
 ```
-See the documentation on [importing data](/kuzu/docs/import/csv/) for more details on the parameters for CSV import.
+See the documentation on [importing data](/docs/import/csv/) for more details on the parameters for CSV import.
 
 ### Show table information
 
@@ -276,7 +276,7 @@ RETURN u2.username, follower_count
 We might also be interested in finding the shortest path between two users.
 For example, how many follows does it take to get from user `silentguy245` to `epicwolf202`?
 
-We can query this by using a [recursive match](/kuzu/docs/cypher/query-clauses/match/) to find the shortest path length:
+We can query this by using a [recursive match](/docs/cypher/query-clauses/match/) to find the shortest path length:
 ```rs
 let result4 = conn.query(
     "MATCH p = (u1:User)-[f:FOLLOWS* SHORTEST]->(u2:User)
@@ -292,7 +292,7 @@ Returns:
 ```
 This will return a result of the `RECURSIVE_REL` datatype, which as you can see is difficult to interpret.
 
-To make this more useful, we will collect just the usernames in the path by using a [recursive relationship function](/kuzu/docs/cypher/expressions/recursive-rel-functions/)
+To make this more useful, we will collect just the usernames in the path by using a [recursive relationship function](/docs/cypher/expressions/recursive-rel-functions/)
 ```rs
 let result5 = conn.query(
     "MATCH p = (u1:User)-[f:FOLLOWS* SHORTEST]->(u2:User)
@@ -332,7 +332,7 @@ This tells us that there are 667 paths of length 3 in the graph. Next, we use a 
 #### Run a prepared statement
 
 We will now modify the query to only match paths with userA, userB, and userC.
-Here, we will use [prepared statements](/kuzu/docs/get-started/prepared-statements/) to separate the query from its _parameters_.
+Here, we will use [prepared statements](/docs/get-started/prepared-statements/) to separate the query from its _parameters_.
 We arbitrarily choose userA to be `epicwolf202`, userB to be `stormcat597`, and userC to be `stormfox762`.
 
 ```rs

@@ -4,7 +4,7 @@ description: Export query results to JSON files with support for nested data str
 ---
 
 The `COPY TO` clause can export query results to a JSON file. To use this feature, you have to install the
-JSON extension using the instructions shown [here](/kuzu/docs/extensions/json).
+JSON extension using the instructions shown [here](/docs/extensions/json).
 
 To demonstrate this, we will create a node table and insert some data into it.
 ```cypher

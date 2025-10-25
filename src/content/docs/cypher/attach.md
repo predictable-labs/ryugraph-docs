@@ -16,5 +16,5 @@ DETACH work;
 Except for attaching to local Kuzu databases, attaching to external databases requires installing an extension.
 That is why we provide detailed documentation about attaching to external databases under the extensions section 
 of the documentation:
-- For attaching to Kuzu databases, see the documentation [here](/kuzu/docs/extensions/attach/kuzu)
-- For attaching to relational databases, see the documentation [here](/kuzu/docs/extensions/attach/rdbms)
+- For attaching to Kuzu databases, see the documentation [here](/docs/extensions/attach/kuzu)
+- For attaching to relational databases, see the documentation [here](/docs/extensions/attach/rdbms)

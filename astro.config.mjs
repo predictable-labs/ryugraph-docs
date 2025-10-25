@@ -16,7 +16,7 @@ process.env.ASTRO_TELEMETRY_DISABLED = '1';
 // https://astro.build/config
 export default defineConfig({
     site,
-    base: "/kuzu/docs/",
+    base: "/docs/",
     server: {
         host: '0.0.0.0',
         port: 4321
@@ -106,7 +106,7 @@ export default defineConfig({
                 },
                 {
                     tag: "script",
-                    attrs: { src: "/kuzu/docs/remove-prompt.js", type: "text/javascript" }
+                    attrs: { src: "/docs/remove-prompt.js", type: "text/javascript" }
                 },
 
             ],

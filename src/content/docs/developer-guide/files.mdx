@@ -58,7 +58,7 @@ When loading an extension using `LOAD <extension_name>`, Kuzu looks for the exte
 
 ### HTTPS local cache
 
-For the `httpfs` extension, when its [local cache](/kuzu/docs/extensions/httpfs/#local-cache)
+For the `httpfs` extension, when its [local cache](/docs/extensions/httpfs/#local-cache)
 is enabled using the command `CALL HTTP_CACHE_FILE=TRUE`, Kuzu saves the cached files under `.cache`
 in the extension's local directory inside `~/.kuzu/extensions`.
 The cached files are always removed when the transaction commits or rolls back.

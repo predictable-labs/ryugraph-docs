@@ -29,7 +29,7 @@ The optimizer contains a set of optimization rules. Each rule is a transformatio
 
 The processor takes a `LogicalPlan` as input and maps it to a `PhysicalPlan`. A physical plan is a sequence of physical operators, each of which is an implementation of logical operators with a specific algorithm. For example, a logical `JOIN` can be mapped to physical `INDEX_NESTED_LOOP_JOIN` or `HASH_JOIN`.
 
-In addition, the processor contains a task scheduler which breaks down a physical plan into multiple pipelines for [morsel-driven parallelism](/kuzu/docs/developer-guide/database-internal/execution).
+In addition, the processor contains a task scheduler which breaks down a physical plan into multiple pipelines for [morsel-driven parallelism](/docs/developer-guide/database-internal/execution).
 
 ### Expression evaluator
 

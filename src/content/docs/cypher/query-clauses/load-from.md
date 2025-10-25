@@ -42,16 +42,16 @@ that bind to the scanned tuples.
 
 :::caution[Note]
 See the
-[CSV Configurations](/kuzu/docs/import/csv/#csv-configurations) and [ignore erroneous rows
-](/kuzu/docs/import/csv/#ignore-erroneous-rows) documentation pages for the `COPY FROM` file.
+[CSV Configurations](/docs/import/csv/#csv-configurations) and [ignore erroneous rows
+](/docs/import/csv/#ignore-erroneous-rows) documentation pages for the `COPY FROM` file.
 The configurations documented in those pages can also be specified after the `LOAD FROM` statement inside `()` when scanning
 CSV files. For example, you can indicate that the first line should
 be interpreted as a header line by setting `(headers = true)` or that the CSV delimiter is '|' by setting `(DELIM="|")`.
-Some of these configurations are also by default [automatically detected](/kuzu/docs/import/csv/#csv-configurations) by Kuzu when scanning CSV files.
+Some of these configurations are also by default [automatically detected](/docs/import/csv/#csv-configurations) by Kuzu when scanning CSV files.
 These configurations determine the names and data types of the
 variables that bind to the fields scanned from CSV files.
-This page does not document those options in detail. We refer you to [CSV Configurations](/kuzu/docs/import/csv/#csv-configurations) and
-[ignore erroneous rows](/kuzu/docs/import/csv/#ignore-erroneous-rows) documentation pages for details.
+This page does not document those options in detail. We refer you to [CSV Configurations](/docs/import/csv/#csv-configurations) and
+[ignore erroneous rows](/docs/import/csv/#ignore-erroneous-rows) documentation pages for details.
 :::
 
 The syntax for using `LOAD FROM` to scan a CSV file is similar to the one used for using `COPY FROM` with CSV files.
@@ -272,7 +272,7 @@ LOAD FROM "user.json" RETURN *;
 └─────────┴─────┘
 ```
 
-See the documentation on the JSON extension [here](/kuzu/docs/extensions/json) for details.
+See the documentation on the JSON extension [here](/docs/extensions/json) for details.
 
 ### In-memory JSON objects
 
@@ -281,7 +281,7 @@ document database like MongoDB (or even a search engine like Elasticsearch). In 
 may want to scan these objects without persisting them to JSON files.
 
 The JSON extension provides the `json_structure` function for this use case (see its documentation
-[here](/kuzu/docs/extensions/json#json-functions)).
+[here](/docs/extensions/json#json-functions)).
 
 As an example, let's say we have the same JSON object as shown above in the JSON file example,
 but this time, we obtain the JSON object on the fly from a REST API. We can use the client language
@@ -403,11 +403,11 @@ RETURN age, name LIMIT 3;
 
 By default, Kuzu will infer the column names and data types from the scan source automatically.
 - For Parquet, Pandas, Polars and PyArrow, column names and data types are always available in the data source
-- For CSV: The behavior is determined by the [CSV scanning configuration](/kuzu/docs/import/csv/#csv-configurations), which are specified at the end of `LOAD FROM`,  inside `()`, similar
+- For CSV: The behavior is determined by the [CSV scanning configuration](/docs/import/csv/#csv-configurations), which are specified at the end of `LOAD FROM`,  inside `()`, similar
 to `COPY FROM` statements. We review the details of this behavior [below](#csv).
 - For JSON, we use keys as column names, and infer a common data type from each key's values. To use `LOAD FROM` with JSON, you need
-to have the [JSON extension](/kuzu/docs/extensions/json) installed. More details on using `LOAD FROM` with JSON files is provided
-on the documentation page for the [JSON extension](/kuzu/docs/extensions/json).
+to have the [JSON extension](/docs/extensions/json) installed. More details on using `LOAD FROM` with JSON files is provided
+on the documentation page for the [JSON extension](/docs/extensions/json).
 
 You can enforce specific column names and data types when reading, by using the `LOAD WITH HEADERS (<name> <dataType>, ...) FROM ...` syntax.
 
@@ -439,9 +439,9 @@ casting operation fails.
 Errors can happen when scanning different lines or elements of an input file with `LOAD FROM`.
 Error can happen for several reasons, such as a line in the scanned file is malformed (e.g., in CSV files)
 or a field in the scanned line cannot be cast into its expected data type (e.g., due to an integer overflow).
-You can  skip erroneous lines when scanning large files by setting [`IGNORE_ERRORS`](/kuzu/docs/import#ignore-erroneous-rows)
+You can  skip erroneous lines when scanning large files by setting [`IGNORE_ERRORS`](/docs/import#ignore-erroneous-rows)
 configuration to `true`. This configuration is also supported when using `COPY FROM` and the details of this feature
-is documented in the [ignore erroneous rows section of `COPY FROM`](/kuzu/docs/import#ignore-erroneous-rows).
+is documented in the [ignore erroneous rows section of `COPY FROM`](/docs/import#ignore-erroneous-rows).
 
 Here is an example. Suppose the CSV file `user.csv` contain the following rows:
 ```csv
@@ -464,5 +464,5 @@ RETURN name, age;
 │ Alice  │ 4     │
 └────────┴───────┘
 ```
-You can also see the details of any warnings generated by the skipped lines using the [SHOW_WARNINGS](/kuzu/docs/cypher/query-clauses/call/#show_warnings) function.
-See the "Ignore erroneous rows" [`section`](/kuzu/docs/import#ignore-erroneous-rows) of `COPY FROM` for more details.
+You can also see the details of any warnings generated by the skipped lines using the [SHOW_WARNINGS](/docs/cypher/query-clauses/call/#show_warnings) function.
+See the "Ignore erroneous rows" [`section`](/docs/import#ignore-erroneous-rows) of `COPY FROM` for more details.

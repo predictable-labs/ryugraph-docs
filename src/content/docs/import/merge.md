@@ -3,13 +3,13 @@ title: Merge
 description: Insert small amounts of data into existing Kuzu tables using the MERGE clause with nodes and relationships.
 ---
 
-For small graphs (a few thousand nodes), the `MERGE` [Cypher clause](/kuzu/docs/cypher/data-manipulation-clauses)
+For small graphs (a few thousand nodes), the `MERGE` [Cypher clause](/docs/cypher/data-manipulation-clauses)
 can be used to insert nodes and
 relationships to existing tables in Kuzu. These are similar to SQL's `INSERT` statements, but bear in
 mind that they are slower than `COPY FROM`, which is optimized for bulk inserts. It's generally
 recommended that the `MERGE` clause is only used to do small additions or updates on a sporadic basis.
 
-If you want to do bulk inserts, see the [COPY FROM](/kuzu/docs/import) page for instructions for your input format.
+If you want to do bulk inserts, see the [COPY FROM](/docs/import) page for instructions for your input format.
 
 ## `MERGE` single nodes or relationships
 

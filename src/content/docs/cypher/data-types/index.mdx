@@ -365,7 +365,7 @@ WITH {first:'Adam', last: 'Smith'} AS full_name
 RETURN struct_extract(full_name, 'first') AS first_name;
 ```
 
-Functions that work on `STRUCT`s can be found [here](/kuzu/docs/cypher/expressions/struct-functions/).
+Functions that work on `STRUCT`s can be found [here](/docs/cypher/expressions/struct-functions/).
 
 ## MAP
 
@@ -398,7 +398,7 @@ RETURN map([1, 2], ['a', 'b']) AS m;
 └────────────────────┘
 ```
 
-Functions that work on map objects can be found [here](/kuzu/docs/cypher/expressions/map-functions/).
+Functions that work on map objects can be found [here](/docs/cypher/expressions/map-functions/).
 
 ## UNION
 
@@ -438,7 +438,7 @@ MATCH (d:demo) RETURN d.b;
 └──────────────────────────────┘
 ```
 
-Functions that work on `UNION` data types can be found [here](/kuzu/docs/cypher/expressions/union-functions/).
+Functions that work on `UNION` data types can be found [here](/docs/cypher/expressions/union-functions/).
 
 ## BLOB
 
@@ -619,7 +619,7 @@ Kuzu supports two list-like data types: (i) variable-length lists, simply called
 
 <LinkCard
   title="How to work with LIST and ARRAY"
-  href="/kuzu/docs/cypher/data-types/list-and-array/"
+  href="/docs/cypher/data-types/list-and-array/"
   description="Example usage of LIST and ARRAY data types"
 />
 
@@ -627,7 +627,7 @@ Kuzu supports two list-like data types: (i) variable-length lists, simply called
 ## JSON
 
 :::note[Note]
-The JSON data type is not natively available in Kuzu, and requires the [JSON extension](/kuzu/docs/extensions/json)
+The JSON data type is not natively available in Kuzu, and requires the [JSON extension](/docs/extensions/json)
 :::
 
 Using the official `json` extension, you can model and operate on properties as JSON natively via the `JSON`
@@ -635,6 +635,6 @@ logical type, rather than as a string.
 
 <LinkCard
   title="How to work with JSON"
-  href="/kuzu/docs/extensions/json#json-data-type/"
+  href="/docs/extensions/json#json-data-type/"
   description="Example usage of JSON data type"
 />

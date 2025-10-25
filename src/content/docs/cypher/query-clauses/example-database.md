@@ -7,7 +7,7 @@ We use the following example graph dataset that
 consists of `User` and `City` nodes, `Follows` relationships between users,
 and `LivesIn` relationships between users and cities.
 
-![](/kuzu/docs/img/running-example.png)
+![](/docs/img/running-example.png)
 
 The DDL statements to define the schema of this database, the csv files containing
 the records of the tables in the database and the data import (`COPY FROM`) commands

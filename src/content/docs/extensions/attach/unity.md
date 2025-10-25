@@ -13,7 +13,7 @@ issues or to discuss your use case, please reach out to us on GitHub or Discord.
 
 ## Usage
 
-Please see [Install an extension](/kuzu/docs/extensions#install-an-extension) and [Load an extension](/kuzu/docs/extensions#load-an-extension) first before getting started.
+Please see [Install an extension](/docs/extensions#install-an-extension) and [Load an extension](/docs/extensions#load-an-extension) first before getting started.
 
 #### Set up a Unity Catalog server
 

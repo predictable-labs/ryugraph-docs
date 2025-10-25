@@ -9,12 +9,12 @@ You can read, write, or glob files hosted on object storage servers using the
 
 Accessing S3 storage is implemented as a feature of the `httpfs` extension.
 
-Please see [Install an extension](/kuzu/docs/extensions#install-an-extension) and [Load an extension](/kuzu/docs/extensions#load-an-extension) first before getting started.
+Please see [Install an extension](/docs/extensions#install-an-extension) and [Load an extension](/docs/extensions#load-an-extension) first before getting started.
 
 ### Configure the connection
 
 Once the `httpfs` extension is loaded, you can configure the S3 connection using
-[CALL](/kuzu/docs/cypher/configuration) statements in Cypher.
+[CALL](/docs/cypher/configuration) statements in Cypher.
 ```cypher
 CALL <option_name>=<option_value>
 ```
@@ -107,4 +107,4 @@ The table below shows which parts of the S3 API are needed for each feature of t
 
 Scanning the same file multiple times can be slow and redundant.
 To avoid this, you can locally cache remote files to improve performance for repeated scans.
-See the [local cache](/kuzu/docs/extensions/httpfs#local-cache) section for more details.
+See the [local cache](/docs/extensions/httpfs#local-cache) section for more details.

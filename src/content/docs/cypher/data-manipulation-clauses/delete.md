@@ -5,7 +5,7 @@ description: Delete node records from your tables.
 
 The `DELETE` clause deletes node or relationship records from the table.
 
-We will use the example database for demonstration, whose schema and data import commands are given [here](/kuzu/docs/cypher/data-manipulation-clauses/example-database).
+We will use the example database for demonstration, whose schema and data import commands are given [here](/docs/cypher/data-manipulation-clauses/example-database).
 
 ## Delete nodes
 

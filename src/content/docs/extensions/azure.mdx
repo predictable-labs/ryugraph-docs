@@ -7,14 +7,14 @@ and [Azure Data Lake Storage (ADLS)](https://learn.microsoft.com/en-us/azure/sto
 
 ## Usage
 
-Unlike the [S3](/kuzu/docs/extensions/s3) and [GCS](/kuzu/docs/extensions/gcs) extensions, the `azure` extension
+Unlike the [S3](/docs/extensions/s3) and [GCS](/docs/extensions/gcs) extensions, the `azure` extension
 is implemented as a separate extension, rather than as a feature of the `httpfs` extension.
 
-Please see [Install an extension](/kuzu/docs/extensions#install-an-extension) and [Load an extension](/kuzu/docs/extensions#load-an-extension) first before getting started.
+Please see [Install an extension](/docs/extensions#install-an-extension) and [Load an extension](/docs/extensions#load-an-extension) first before getting started.
 
 ### Configure the connection
 
-Before reading and writing from Azure, you have to configure the connection using [CALL](/kuzu/docs/cypher/configuration) statements.
+Before reading and writing from Azure, you have to configure the connection using [CALL](/docs/cypher/configuration) statements.
 
 ```cypher
 CALL <OPTION_NAME> = <OPTION_VALUE>;

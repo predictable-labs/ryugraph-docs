@@ -23,12 +23,12 @@ This extension provides the following functions:
 
 ## Usage
 
-Please see [Install an extension](/kuzu/docs/extensions#install-an-extension) and [Load an extension](/kuzu/docs/extensions#load-an-extension) first before getting started.
+Please see [Install an extension](/docs/extensions#install-an-extension) and [Load an extension](/docs/extensions#load-an-extension) first before getting started.
 
 ### Example dataset
 
 Below is an example demonstrating two ways in which such a dataset can be created. The first is to use some external
-library, such as `sentence_transformers` in Python to create the embeddings. Alternatively, you can use Kuzu's [`llm`](/kuzu/docs/extensions/llm)
+library, such as `sentence_transformers` in Python to create the embeddings. Alternatively, you can use Kuzu's [`llm`](/docs/extensions/llm)
 extension to directly create the embeddings using Cypher.
 
 <Tabs syncKey="vector">
@@ -411,7 +411,7 @@ Example output:
 ```
 
 ## Filtered vector search
-Kuzu allows you to combine vector search with filter predicates by using [projected graphs](/kuzu/docs/extensions/algo#projected-graphs).
+Kuzu allows you to combine vector search with filter predicates by using [projected graphs](/docs/extensions/algo#projected-graphs).
 
 For example, we can search for books similar to "quantum world", but only those that were published after 2010.
 

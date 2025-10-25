@@ -7,7 +7,7 @@ The Settings Panel, which you can access by clicking `Settings` in the top right
 contains several options to configure your schema and query result visualizations. Below is 
 a screenshot of the Settings Panel.
 
-<img src="/kuzu/docs/img/visualization/settings-panel.png" />
+<img src="/docs/img/visualization/settings-panel.png" />
 
 The available configurations are:
 

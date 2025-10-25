@@ -129,7 +129,7 @@ The following query adds a comment to `User` table.
 ```cypher
 COMMENT ON TABLE User IS 'User information';
 ```
-Comments can be extracted through the `SHOW_TABLES()` function. See [CALL](/kuzu/docs/cypher/query-clauses/call/) for more information.
+Comments can be extracted through the `SHOW_TABLES()` function. See [CALL](/docs/cypher/query-clauses/call/) for more information.
 ```cypher
 CALL SHOW_TABLES() RETURN *;
 ```

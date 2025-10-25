@@ -5,7 +5,7 @@ description: Update properties of node or relationship records to new values.
 
 The `SET` clause is similar to that in SQL. It allows updating properties of node or relationship records (possibly `NULL`).
 
-We will use the example database for demonstration, whose schema and data import commands are given [here](/kuzu/docs/cypher/data-manipulation-clauses/example-database).
+We will use the example database for demonstration, whose schema and data import commands are given [here](/docs/cypher/data-manipulation-clauses/example-database).
 
 ## Set node properties
 

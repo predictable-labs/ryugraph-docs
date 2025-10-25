@@ -9,7 +9,7 @@ databases. You can use `COPY FROM` to import data into an empty table or to appe
 
 There are a set of CSV configurations you can set during `COPY FROM` (as well as `LOAD FROM`). We will cover
 these parameters below in the [CSV Configurations](#csv-configurations) section. This page first covers
-examples of loading into node and relationship tables. Please see the section about [Ignoring Erroneous Rows](/kuzu/docs/import#ignore-erroneous-rows)
+examples of loading into node and relationship tables. Please see the section about [Ignoring Erroneous Rows](/docs/import#ignore-erroneous-rows)
 on how to skip erroneous CSV rows during the import.
 
 :::caution[Guidelines]
@@ -127,7 +127,7 @@ The following configuration parameters are supported:
 | `ESCAPE`               | Character within string quotes to escape QUOTE and other characters, e.g., a line break. <br/> See the important note below about line breaks lines below.                                                                                                                                                                                                  | `\`           |
 | `SKIP`                 | Number of rows to skip from the input file                                                                                                                                                                                                                                                                                                                  | `0`           |
 | `PARALLEL`             | Read CSV files in parallel or not                                                                                                                                                                                                                                                                                                                           | `true`        |
-| `IGNORE_ERRORS`        | Skips malformed rows in CSV files if set to true. Use [`SHOW_WARNINGS`](/kuzu/docs/cypher/query-clauses/call/#show_warnings) function to view information about malformed rows. Also see [`CLEAR_WARNINGS`](/kuzu/docs/cypher/query-clauses/call/#clear_warnings) function. See more on [Warnings table](/kuzu/docs/import#warnings-table-inspecting-skipped-rows) to inspect skipped rows. | `false`       |
+| `IGNORE_ERRORS`        | Skips malformed rows in CSV files if set to true. Use [`SHOW_WARNINGS`](/docs/cypher/query-clauses/call/#show_warnings) function to view information about malformed rows. Also see [`CLEAR_WARNINGS`](/docs/cypher/query-clauses/call/#clear_warnings) function. See more on [Warnings table](/docs/import#warnings-table-inspecting-skipped-rows) to inspect skipped rows. | `false`       |
 | `auto_detect`          | Turn ON/OFF the auto detection of configurations (more details below)                                                                                                                                                                                                                                                                                       | `true`        |
 | `sample_size`          | The number of sample CSV lines to use when auto detecting CSV configurations (more details below)                                                                                                                                                                                                                                                           | 256          |
 | `NULL_STRINGS`         | The strings that should be treated as nulls in the CSV file.                                                                                                                                                                                                                                                           | `""`(empty string)          |
@@ -218,4 +218,4 @@ LOAD FROM 'user.csv.gz' RETURN *;
 
 ## Ignore erroneous rows
 
-See the [Ignore erroneous rows](/kuzu/docs/import#ignore-erroneous-rows) section for more details.
+See the [Ignore erroneous rows](/docs/import#ignore-erroneous-rows) section for more details.

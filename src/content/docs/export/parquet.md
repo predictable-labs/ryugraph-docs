@@ -37,7 +37,7 @@ Available options are:
 </div>
 
 :::caution[Notes]
-- Exporting [fixed list](/kuzu/docs/cypher/data-types#list-and-array) data types to Parquet is not yet supported.
-- [UNION](/kuzu/docs/cypher/data-types#union) is exported as a [STRUCT](/kuzu/docs/cypher/data-types#struct), which is the internal representation of the `Union` data type.
+- Exporting [fixed list](/docs/cypher/data-types#list-and-array) data types to Parquet is not yet supported.
+- [UNION](/docs/cypher/data-types#union) is exported as a [STRUCT](/docs/cypher/data-types#struct), which is the internal representation of the `Union` data type.
 - Currently, only Snappy compression is supported for exports.
 :::
