@@ -37,16 +37,11 @@ export default defineConfig({
         starlight({
             favicon: '/img/favicon.ico',
             title: 'Ryugraph',
-            logo: {
-                light: '/src/assets/logo/ryugraph-logo.png',
-                dark: '/src/assets/logo/ryugraph-logo-inverse.png',
-                replacesTitle: true,
-            },
             social: {
-                github: 'https://github.com/ryugraphdb/ryugraph',
+                github: 'https://github.com/predictable-labs/ryugraph',
             },
             editLink: {
-                baseUrl: 'https://github.com/ryugraphdb/ryugraph-docs/edit/main',
+                baseUrl: 'https://github.com/predictable-labs/ryugraph-docs/edit/main',
             },
             customCss: ['./src/styles/custom.css'],
             expressiveCode: {

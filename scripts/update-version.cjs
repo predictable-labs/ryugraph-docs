@@ -1,4 +1,4 @@
-const GITHUB_API_URL = "https://api.github.com/repos/ryugraphdb/ryugraph/releases/latest";
+const GITHUB_API_URL = "https://api.github.com/repos/predictable-labs/ryugraph/releases/latest";
 const fs = require('fs/promises');
 const path = require('path');
 

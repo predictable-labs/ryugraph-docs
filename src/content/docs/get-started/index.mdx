@@ -41,7 +41,7 @@ let package = Package(
         .iOS(.v14),
     ],
     dependencies: [
-        .package(url: "https://github.com/ryugraphdb/ryugraph-swift/", branch: "${version}"),
+        .package(url: "https://github.com/predictable-labs/ryugraph-swift/", branch: "${version}"),
     ],
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
@@ -93,14 +93,14 @@ and analysis on small datasets, without persisting the data to disk.
 ## Quick start
 
 Ensure that you have [installed](/docs/installation/) Ryugraph using the CLI or your preferred client API.
-Also download the example CSV files [from our GitHub repo](https://github.com/ryugraphdb/ryugraph/tree/master/dataset/demo-db/csv).
+Also download the example CSV files [from our GitHub repo](https://github.com/predictable-labs/ryugraph/tree/master/dataset/demo-db/csv).
 
 ```bash
 mkdir ./data/
-curl -L -o ./data/city.csv https://raw.githubusercontent.com/ryugraphdb/ryugraph/refs/heads/master/dataset/demo-db/csv/city.csv
-curl -L -o ./data/user.csv https://raw.githubusercontent.com/ryugraphdb/ryugraph/refs/heads/master/dataset/demo-db/csv/user.csv
-curl -L -o ./data/follows.csv https://raw.githubusercontent.com/ryugraphdb/ryugraph/refs/heads/master/dataset/demo-db/csv/follows.csv
-curl -L -o ./data/lives-in.csv https://raw.githubusercontent.com/ryugraphdb/ryugraph/refs/heads/master/dataset/demo-db/csv/lives-in.csv
+curl -L -o ./data/city.csv https://raw.githubusercontent.com/predictable-labs/ryugraph/refs/heads/master/dataset/demo-db/csv/city.csv
+curl -L -o ./data/user.csv https://raw.githubusercontent.com/predictable-labs/ryugraph/refs/heads/master/dataset/demo-db/csv/user.csv
+curl -L -o ./data/follows.csv https://raw.githubusercontent.com/predictable-labs/ryugraph/refs/heads/master/dataset/demo-db/csv/follows.csv
+curl -L -o ./data/lives-in.csv https://raw.githubusercontent.com/predictable-labs/ryugraph/refs/heads/master/dataset/demo-db/csv/lives-in.csv
 ```
 
 In this example, we will create a graph with two node types, `User` and `City`, and two relationship types, `Follows` and `LivesIn`.
@@ -451,7 +451,7 @@ package main
 import (
     "fmt"
 
-    "github.com/ryugraphdb/go-ryugraph"
+    "github.com/predictable-labs/go-ryugraph"
 )
 
 func main() {

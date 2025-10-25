@@ -167,7 +167,7 @@ as HTTP or gRPC). You are free to open any number of client processes that issue
 Note that in terms of processes that embed Ryugraph, this design pattern follows
 [scenario 1](#scenario-1-one-process-that-creates-a-read_write-database) above as there is actually
 one process that creates a `READ_WRITE` Database object. To enable you to get up and running with such an architecture,
-we provide a REST-style [Ryugraph API server](https://github.com/ryugraphdb/api-server) powered by Express.js.
+we provide a REST-style [Ryugraph API server](https://github.com/predictable-labs/api-server) powered by Express.js.
 Pictorially, this design pattern looks as follows:
 
 <img src="/docs/img/concurrency/ryugraph-concurrency-3.svg" />

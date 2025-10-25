@@ -14,7 +14,7 @@ in Python to run almost any graph algorithm on a Ryugraph subgraph.
 ## Prepare the dataset
 
 A dataset of Nobel laureates and their mentorship network is provided
-[here](https://raw.githubusercontent.com/ryugraphdb/tutorials/main/src/network_analysis/data.zip).
+[here](https://raw.githubusercontent.com/predictable-labs/tutorials/main/src/network_analysis/data.zip).
 Download the dataset to your local directory and unzip it.
 
 The nodes in the dataset are scholars who won Nobel prizes, as well as other
@@ -409,4 +409,4 @@ is available. If not, you can always fall back to using NetworkX, which has a fa
 graph algorithms.
 
 To reproduce the analysis shown in this tutorial, see the code
-[here](https://github.com/ryugraphdb/tutorials/tree/main/src/network_analysis).
+[here](https://github.com/predictable-labs/tutorials/tree/main/src/network_analysis).

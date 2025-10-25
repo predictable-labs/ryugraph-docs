@@ -12,16 +12,16 @@ import { Code } from 'astro-expressive-code/components';
 export const DOWNLOAD_LINKS = {
   cli:{
     linux: `# x86-64
-curl -L -O https://github.com/ryugraphdb/ryugraph/releases/download/v${version}/ryugraph_cli-linux-x86_64.tar.gz
+curl -L -O https://github.com/predictable-labs/ryugraph/releases/download/v${version}/ryugraph_cli-linux-x86_64.tar.gz
 # aarch64
-curl -L -O https://github.com/ryugraphdb/ryugraph/releases/download/v${version}/ryugraph_cli-linux-aarch64.tar.gz
+curl -L -O https://github.com/predictable-labs/ryugraph/releases/download/v${version}/ryugraph_cli-linux-aarch64.tar.gz
 
 tar xzf ryugraph_cli-*.tar.gz`,
-macos: `curl -L -O https://github.com/ryugraphdb/ryugraph/releases/download/v${version}/ryugraph_cli-osx-universal.tar.gz
+macos: `curl -L -O https://github.com/predictable-labs/ryugraph/releases/download/v${version}/ryugraph_cli-osx-universal.tar.gz
 tar xzf ryugraph_cli-*.tar.gz
 ./ryugraph`,
-win: `curl -L -O https://github.com/ryugraphdb/ryugraph/releases/download/v${version}/ryugraph_cli-windows-x86_64.zip`,
-winUrl: `https://github.com/ryugraphdb/ryugraph/releases/download/v${version}/ryugraph_cli-windows-x86_64.zip`,
+win: `curl -L -O https://github.com/predictable-labs/ryugraph/releases/download/v${version}/ryugraph_cli-windows-x86_64.zip`,
+winUrl: `https://github.com/predictable-labs/ryugraph/releases/download/v${version}/ryugraph_cli-windows-x86_64.zip`,
   },
 java: `<dependency>
   <groupId>com.ryugraphdb</groupId>
@@ -31,19 +31,19 @@ java: `<dependency>
 `,
 cxx: {
     linux: `# x86-64
-curl -L -O https://github.com/ryugraphdb/ryugraph/releases/download/v${version}/libryugraph-linux-x86_64.tar.gz
+curl -L -O https://github.com/predictable-labs/ryugraph/releases/download/v${version}/libryugraph-linux-x86_64.tar.gz
 # aarch64
-curl -L -O https://github.com/ryugraphdb/ryugraph/releases/download/v${version}/libryugraph-linux-aarch64.tar.gz
+curl -L -O https://github.com/predictable-labs/ryugraph/releases/download/v${version}/libryugraph-linux-aarch64.tar.gz
 
 tar xzf libryugraph-*.tar.gz`,
-    macos: `curl -L -O https://github.com/ryugraphdb/ryugraph/releases/download/v${version}/libryugraph-osx-universal.tar.gz
+    macos: `curl -L -O https://github.com/predictable-labs/ryugraph/releases/download/v${version}/libryugraph-osx-universal.tar.gz
 
 tar xzf libryugraph-*.tar.gz`,
-    win: `curl -L -O https://github.com/ryugraphdb/ryugraph/releases/download/v${version}/libryugraph-windows-x86_64.zip`
+    win: `curl -L -O https://github.com/predictable-labs/ryugraph/releases/download/v${version}/libryugraph-windows-x86_64.zip`
 },
-go: `go get github.com/ryugraphdb/go-ryugraph@v${version}`,
+go: `go get github.com/predictable-labs/go-ryugraph@v${version}`,
 swift: `dependencies: [
-  .package(url: "https://github.com/ryugraphdb/ryugraph-swift/", branch: "${version}"),
+  .package(url: "https://github.com/predictable-labs/ryugraph-swift/", branch: "${version}"),
 ],`
 }
 
@@ -52,7 +52,7 @@ a variety of programming languages. This page shows all the ways you can install
 After installation, you can learn how to run Ryugraph by [creating your first graph](/docs/get-started).
 
 :::note[License]
-All source code and pre-compiled binaries of Ryugraph are distributed under the [MIT License](https://github.com/ryugraphdb/ryugraph/blob/master/LICENSE). By installing and using Ryugraph, you acknowledge and agree to these terms.
+All source code and pre-compiled binaries of Ryugraph are distributed under the [MIT License](https://github.com/predictable-labs/ryugraph/blob/master/LICENSE). By installing and using Ryugraph, you acknowledge and agree to these terms.
 :::
 
 ## Command Line (Shell)
@@ -219,7 +219,7 @@ To add `ryugraph-swift` to your Swift project, you can use the Swift package man
 Alternatively, you can add the package through Xcode:
 1. Open your Xcode project.
 2. Go to `File` > `Add Packages Dependencies...`.
-3. Enter the URL of the ryugraph-swift repository: `https://github.com/ryugraphdb/ryugraph-swift`.
+3. Enter the URL of the ryugraph-swift repository: `https://github.com/predictable-labs/ryugraph-swift`.
 4. Select the version you want to use (e.g., {version} for the latest stable release or `main` for the latest development version).
 
 
@@ -257,14 +257,14 @@ program by adding the directory to your build system's search paths.
 ## Ryugraph Explorer
 
 Ryugraph Explorer is a web-based GUI for Ryugraph. It allows you to explore and query your Ryugraph database
-using a web browser. Refer to the Ryugraph Explorer [GitHub repo](https://github.com/ryugraphdb/explorer)
+using a web browser. Refer to the Ryugraph Explorer [GitHub repo](https://github.com/predictable-labs/explorer)
 for more details.
 
 ## Ryugraph MCP Server
 
 Our [Model Context Protocol](https://modelcontextprotocol.io/introduction) server allows you to expose
 your Ryugraph database as a tool that can be used by LLMs and agents.
-Refer to the Ryugraph-MCP [GitHub repo](https://github.com/ryugraphdb/ryugraph-mcp-server) for more details.
+Refer to the Ryugraph-MCP [GitHub repo](https://github.com/predictable-labs/ryugraph-mcp-server) for more details.
 
 ## Nightly Builds
 
@@ -272,8 +272,8 @@ If you want access to the latest features in development, you can use our nightl
 
 - Python: `uv pip install --pre ryugraph`
 - Node.js: `npm i ryugraph@next`
-- Java: The latest snapshot version is available on [GitHub Packages](https://github.com/ryugraphdb/ryugraph/packages/2258307)
+- Java: The latest snapshot version is available on [GitHub Packages](https://github.com/predictable-labs/ryugraph/packages/2258307)
 - For the CLI, C/C++ shared libraries, and Rust crate, the latest nightly versions for each can be
-downloaded from the latest run of [this GitHub Actions workflow](https://github.com/ryugraphdb/ryugraph/actions/workflows/build-and-deploy.yml).
+downloaded from the latest run of [this GitHub Actions workflow](https://github.com/predictable-labs/ryugraph/actions/workflows/build-and-deploy.yml).
 
 </div>
