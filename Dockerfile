@@ -13,5 +13,5 @@ COPY --from=build /home/node/app/dist .
 # Disallow all robots for dev documentation
 RUN printf "User-agent: *\nDisallow: /\n" > ./robots.txt
 
-COPY kuzu-docs.conf /usr/local/apache2/conf/extra/kuzu-docs.conf
-RUN echo "Include conf/extra/kuzu-docs.conf" >> /usr/local/apache2/conf/httpd.conf
+COPY ryugraph-docs.conf /usr/local/apache2/conf/extra/ryugraph-docs.conf
+RUN echo "Include conf/extra/ryugraph-docs.conf" >> /usr/local/apache2/conf/httpd.conf

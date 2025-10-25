@@ -19,9 +19,9 @@ https://github.com/withastro/starlight/blob/main/packages/starlight/style/props.
   --sl-color-black: #17181c;
 
 
-  --sl-color-accent-low: #ca5921;
-  --sl-color-accent: #dc6428;
-  --sl-color-accent-high: #e0743e;
+  --sl-color-accent-low: oklch(0.7477 0.1567 211.72);
+  --sl-color-accent: oklch(0.7977 0.1567 211.72);
+  --sl-color-accent-high: oklch(0.7977 0.1567 211.72);
 
   --sl-color-text: var(--sl-color-gray-2);
   --sl-color-text-accent: var(--sl-color-accent-high);
@@ -130,9 +130,9 @@ body {
   --sl-color-gray-7: hsl(224, 19%, 97%);
   --sl-color-black: hsl(0, 0%, 100%);
 
-  --sl-color-accent-low: #ca5921;
-  --sl-color-accent: #dc6428;
-  --sl-color-accent-high: #e0743e;
+  --sl-color-accent-low: oklch(0.7477 0.1567 211.72);
+  --sl-color-accent: oklch(0.7477 0.1567 211.72);
+  --sl-color-accent-high: oklch(0.7477 0.1567 211.72);
 
   --sl-color-text-accent: var(--sl-color-accent);
   --sl-color-text-invert: var(--sl-color-black);
