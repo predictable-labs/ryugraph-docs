@@ -1,12 +1,12 @@
 ---
 title: Documentation
-description: Documentation for Ryugraph, an open source, embedded graph database that supports
+description: Documentation for Ryu, an open source, embedded graph database that supports
 template: doc
 ---
 
-Welcome to the Ryugraph docs!
+Welcome to the RyuGraph docs!
 
-Ryugraph is an embedded graph database built for query speed and scalability. It is optimized for
+**Ryu** is an embedded graph database built for query speed and scalability. It is optimized for
 handling complex join-heavy analytical workloads on very large graphs and has the following core features:
 
 - Property Graph data model and Cypher query language
@@ -18,42 +18,48 @@ handling complex join-heavy analytical workloads on very large graphs and has th
 - Multi-core query parallelism
 - Serializable ACID transactions
 
-## Why Ryugraph?
+## About Ryu
+
+Ryu is a fork of [Kuzu](https://github.com/kuzudb/kuzu), an embedded graph database originally developed by Kuzu Inc. Following Kuzu's archival in October 2025, Ryu continues the development and evolution of this innovative database technology under the stewardship of [Predictable Labs](https://predictable.sh).
+
+Ryu maintains Kuzu's MIT license, ensuring its continued availability and accessibility under a permissive license for all users, whether for open-source or commercial applications.
+
+## Why Ryu?
 
 Although there are many graph database management systems (GDBMSs) in the market today,
-Ryugraph stands apart because its design and implementation address specific trade-offs that
+Ryu stands apart because its design and implementation address specific trade-offs that
 make it a compelling choice for analytical query workloads on large graphs.
-Below, we list some of the key reasons why you should consider using Ryugraph.
+Below, we list some of the key reasons why you should consider using Ryu.
 
 ### Performance and scalability
 
-Ryugraph is a state-of-the-art graph DBMS that came out of state-of-the-art academic research and is built by a
+Ryu is a state-of-the-art graph DBMS that came out of state-of-the-art academic research and is built by a
 core team of database experts who relentlessly focus on scalability and performance.
 Its founding engineers have co-authored several cutting-edge technical papers and articles on storing
 and querying large graphs.
 
 ### Usability
 
-Ryugraph is built for industry use cases. It implements a suite of features that lower the barrier of entry
+Ryu is built for industry use cases. It implements a suite of features that lower the barrier of entry
 for modeling your data as a graph and querying it in an expressive [graph query language](https://github.com/opencypher/openCypher).
-Because Ryugraph is an embedded database, it runs within your application process, making it easy to set up and use Ryugraph.
-Ryugraph does not require installing any external dependencies or managing it as a DBMS server.
+Because Ryu is an embedded database, it runs within your application process, making it easy to set up and use.
+Ryu does not require installing any external dependencies or managing it as a DBMS server.
 
 ### Interoperability
 
-Ryugraph is designed to be highly interoperable with a variety of external formats and columnar or relational stores,
-including Parquet, Arrow, DuckDB, and more. This allows you to easily move your existing data to and from Ryugraph,
+Ryu is designed to be highly interoperable with a variety of external formats and columnar or relational stores,
+including Parquet, Arrow, DuckDB, and more. This allows you to easily move your existing data to and from Ryu,
 making it a great choice for graph data science, machine learning, and analytics use cases.
 
 ### Structured property graph model
 
-The data model in Ryugraph is based on the property graph model, together with some structure (including
+The data model in Ryu is based on the property graph model, together with some structure (including
 node and relationship tables, and a pre-defined schema). This makes it flexible and intuitive to model your existing
 data as a graph, while also being smart enough to optimize query performance and perform vectorized
 operations at scale.
 
 ### Open source
 
-Ryugraph is open source and has a permissive MIT license, which allows you to build commercial and proprietary
-applications on top of it. Check out [our GitHub repo](https://github.com/predictable-labs/ryugraph) and try out Ryugraph.
+Ryu is open source and has a permissive MIT license, which allows you to build commercial and proprietary
+applications on top of it. Check out [our GitHub repo](https://github.com/predictable-labs/ryugraph) and try out Ryu.
 And while you're there, consider giving us a star and spreading the word!

@@ -28,7 +28,7 @@
 		background: none;
 		border: none;
 		cursor: pointer;
-		padding: 0.25rem;
+		padding: 0.125rem;
 		border-radius: 0.5rem;
 		display: flex;
 		align-items: center;
@@ -41,12 +41,13 @@
 	}
 
 	.toggle-track {
-		width: 3.5rem;
-		height: 1.75rem;
+		width: 3.25rem;
+		height: 1.5rem;
 		background-color: var(--sl-color-gray-5);
+		border: 2px solid var(--sl-color-accent);
 		border-radius: 1rem;
 		position: relative;
-		transition: background-color 0.3s ease;
+		transition: background-color 0.3s ease, border-color 0.3s ease;
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
@@ -85,21 +86,21 @@
 	}
 
 	.toggle-thumb {
-		width: 1.25rem;
-		height: 1.25rem;
-		background: linear-gradient(135deg, var(--sl-color-accent) 0%, #e0743e 100%);
+		width: 1rem;
+		height: 1rem;
+		background: var(--sl-color-accent);
 		border-radius: 50%;
 		position: absolute;
-		top: 0.25rem;
-		left: 0.25rem;
+		top: 0.125rem;
+		left: 0.125rem;
 		transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 		box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 		z-index: 2;
 	}
 
 	:global([data-theme='light']) .toggle-thumb {
-		transform: translateX(1.75rem);
-		background: linear-gradient(135deg, var(--sl-color-accent) 0%, #e0743e 100%);
+		transform: translateX(1.625rem);
+		background: var(--sl-color-accent);
 	}
 </style>
 

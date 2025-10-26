@@ -1,10 +1,29 @@
-# Ryugraph Documentation
+# Ryu Documentation
 
 [![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
 
-This documentation site is built with [Astro](https://astro.build) and
-[Starlight](https://starlight.astro.build). The sections below describe the site's structure and
-the commands for installation, local development and build instructions.
+This is the official documentation site for **RyuGraph**, an embedded graph database built for query speed and scalability. Ryu is optimized for handling complex analytical workloads on very large databases and provides a comprehensive set of retrieval features, including full text search and vector indices.
+
+## About Ryu
+
+Ryu, a fork of Kuzu, is an embedded graph database built for query speed and scalability. Ryu is optimized for handling complex analytical workloads on very large databases and provides a set of retrieval features, such as a full text search and vector indices. Our core feature set includes:
+
+- Flexible Property Graph Data Model and Cypher query language
+- Embeddable, serverless integration into applications
+- Native full text search and vector index
+- Columnar disk-based storage
+- Columnar sparse row-based (CSR) adjacency list/join indices
+- Vectorized and factorized query processor
+- Novel and very fast join algorithms
+- Multi-core query parallelism
+- Serializable ACID transactions
+- Wasm (WebAssembly) bindings for fast, secure execution in the browser
+
+Ryu or RyuGraph is a fork of [Kuzu](https://github.com/kuzudb/kuzu), which was originally developed by Kuzu Inc. Following Kuzu's archival in October 2025, Ryu continues the development and evolution of this embedded graph database technology. Ryu is maintained by Predictable Labs, Inc. and is available under a permissible license, ensuring the continued advancement of this innovative graph database solution.
+
+## Documentation Site
+
+This documentation site is built with [Astro](https://astro.build) and [Starlight](https://starlight.astro.build). The sections below describe the site's structure and the commands for installation, local development and build instructions.
 
 ## 🚀 Project Structure
 
