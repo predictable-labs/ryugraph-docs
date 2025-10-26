@@ -35,8 +35,8 @@ export default defineConfig({
     integrations: [
         sitemap(),
         starlight({
-            favicon: '/img/favicon.ico',
-            title: 'Ryugraph',
+            favicon: '/docs/img/favicon.ico',
+            title: 'RyuGraph',
             social: {
                 github: 'https://github.com/predictable-labs/ryugraph',
             },
@@ -63,11 +63,11 @@ export default defineConfig({
                 },
                 {
                     tag: 'meta',
-                    attrs: { property: 'og:title', content: 'Ryugraph - Graph Database' },
+                    attrs: { property: 'og:title', content: 'RyuGraph - Graph Database' },
                 },
                 {
                     tag: 'meta',
-                    attrs: { property: 'og:description', content: 'Documentation for Ryugraph, an open source, embedded graph database' },
+                    attrs: { property: 'og:description', content: 'Documentation for Ryu, an open source, embedded graph database' },
                 },
                 {
                     tag: 'meta',
@@ -89,11 +89,11 @@ export default defineConfig({
                 },
                 {
                     tag: 'meta',
-                    attrs: { name: 'twitter:title', content: 'Ryugraph - Graph Database' },
+                    attrs: { name: 'twitter:title', content: 'RyuGraph - Graph Database' },
                 },
                 {
                     tag: 'meta',
-                    attrs: { name: 'twitter:description', content: 'Documentation for Ryugraph, an open source, embedded graph database' },
+                    attrs: { name: 'twitter:description', content: 'Documentation for Ryu, an open source, embedded graph database' },
                 },
                 {
                     tag: 'meta',

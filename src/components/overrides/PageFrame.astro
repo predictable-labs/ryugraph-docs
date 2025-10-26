@@ -16,7 +16,9 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 						<div class="sidebar-content-wrapper">
 							<!-- Site Title in Left Sidebar - only shows when both sidebars are present -->
 							<div class="sidebar-title">
-								<SiteTitle />
+								<a href="/" class="site-title">
+									<SiteTitle />
+								</a>
 							</div>
 							<slot name="sidebar" />
 						</div>
