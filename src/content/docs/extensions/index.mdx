@@ -14,7 +14,7 @@ If you've upgraded to the latest version v0.11.3, Ryu has pre-installed and pre-
 You do not need to manually INSTALL or LOAD these extensions.
 
 For Ryu versions before v0.11.3, or to install extensions that haven't been pre-installed into v0.11.3, you have to set up a local extension server.
-The instructions of setting up a local extension server can be found [here](/docs/extensions#host-your-own-extension-server).
+The instructions of setting up a local extension server can be found [here](/extensions#host-your-own-extension-server).
 :::
 
 ## Available extensions
@@ -23,20 +23,20 @@ The following extensions are currently implemented:
 
 | Extension | Description |
 |----------|----------|
-| [algo](/docs/extensions/algo) | Graph algorithms |
-| [azure](/docs/extensions/azure) | Scan from Azure Blob Storage and Azure Data Lake Storage (ADLS) |
-| [delta](/docs/extensions/attach/delta) | Scan data from Delta Lake tables |
-| [duckdb](/docs/extensions/attach/duckdb) | Scan data from an attached DuckDB database |
-| [fts](/docs/extensions/full-text-search) | Perform full-text search using BM25 |
-| [httpfs](/docs/extensions/httpfs) | Read and write files over HTTP(S) protocol. Also used for [attaching a remote Ryugraph database](/docs/extensions/attach/ryugraph). |
-| [iceberg](/docs/extensions/attach/iceberg) | Scan data from Iceberg tables |
-| [json](/docs/extensions/json) | Scan and manipulate JSON data |
-| [llm](/docs/extensions/llm) | Generate text embeddings using external provider APIs |
-| [neo4j](/docs/extensions/neo4j) | Migrate data from Neo4j into Ryugraph |
-| [postgres](/docs/extensions/attach/postgres) | Scan data from an attached PostgreSQL database |
-| [sqlite](/docs/extensions/attach/sqlite) | Scan data from an attached SQLite database |
-| [unity](/docs/extensions/attach/unity) | Scan data from Unity Catalog tables |
-| [vector](/docs/extensions/vector) | Perform vector similarity search |
+| [algo](/extensions/algo) | Graph algorithms |
+| [azure](/extensions/azure) | Scan from Azure Blob Storage and Azure Data Lake Storage (ADLS) |
+| [delta](/extensions/attach/delta) | Scan data from Delta Lake tables |
+| [duckdb](/extensions/attach/duckdb) | Scan data from an attached DuckDB database |
+| [fts](/extensions/full-text-search) | Perform full-text search using BM25 |
+| [httpfs](/extensions/httpfs) | Read and write files over HTTP(S) protocol. Also used for [attaching a remote Ryugraph database](/extensions/attach/ryugraph). |
+| [iceberg](/extensions/attach/iceberg) | Scan data from Iceberg tables |
+| [json](/extensions/json) | Scan and manipulate JSON data |
+| [llm](/extensions/llm) | Generate text embeddings using external provider APIs |
+| [neo4j](/extensions/neo4j) | Migrate data from Neo4j into Ryugraph |
+| [postgres](/extensions/attach/postgres) | Scan data from an attached PostgreSQL database |
+| [sqlite](/extensions/attach/sqlite) | Scan data from an attached SQLite database |
+| [unity](/extensions/attach/unity) | Scan data from Unity Catalog tables |
+| [vector](/extensions/vector) | Perform vector similarity search |
 
 ## Using extensions in Ryugraph
 
@@ -59,7 +59,7 @@ In the latest version v0.11.3 Ryugraph has pre-installed four commonly used exte
 You do not need to manually INSTALL these extensions.
 :::
 
-Official extensions can be installed from a [local extension server](/docs/extensions#host-your-own-extension-server) by running the `INSTALL` command.
+Official extensions can be installed from a [local extension server](/extensions#host-your-own-extension-server) by running the `INSTALL` command.
 
 ```cypher
 INSTALL <EXTENSION_NAME> FROM 'http://localhost:8080/';

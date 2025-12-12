@@ -11,7 +11,7 @@ Currently, Ryugraph supports creating FTS indexes on only node tables' `STRING` 
 
 ## Usage
 
-Please see [Install an extension](/docs/extensions#install-an-extension) and [Load an extension](/docs/extensions#load-an-extension) first before getting started.
+Please see [Install an extension](/extensions#install-an-extension) and [Load an extension](/extensions#load-an-extension) first before getting started.
 
 ### Example dataset
 
@@ -225,7 +225,7 @@ CALL DROP_FTS_INDEX('Book', 'book_index');
 
 ### Show FTS indexes
 
-There is no function to specifically show only FTS indexes. However, you can use [`SHOW_INDEXES`](/docs/cypher/query-clauses/call/)
+There is no function to specifically show only FTS indexes. However, you can use [`SHOW_INDEXES`](/cypher/query-clauses/call/)
 to show all the available indexes in Ryugraph, including FTS indexes.
 
 ```cypher

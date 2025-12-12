@@ -9,11 +9,11 @@ You can read, write, or glob files hosted on object storage servers using the
 
 Accessing GCS storage is implemented as a feature of the `httpfs` extension.
 
-Please see [Install an extension](/docs/extensions#install-an-extension) and [Load an extension](/docs/extensions#load-an-extension) first before getting started.
+Please see [Install an extension](/extensions#install-an-extension) and [Load an extension](/extensions#load-an-extension) first before getting started.
 
 ### Configure the connection
 
-Before reading and writing from private GCS buckets, you have to configure the connection using [CALL](/docs/cypher/configuration) statements.
+Before reading and writing from private GCS buckets, you have to configure the connection using [CALL](/cypher/configuration) statements.
 ```cypher
 CALL <option_name>=<option_value>
 ```
@@ -32,9 +32,9 @@ Alternatively, you can set the following environment variables:
 | `GCS_ACCESS_KEY_ID` | GCS access key ID |
 | `GCS_SECRET_ACCESS_KEY` | GCS secret access key |
 
-Since Ryugraph communicates with GCS using its [interoperability mode](https://cloud.google.com/storage/docs/aws-simple-migration),
+Since Ryugraph communicates with GCS using its [interoperability mode](https://cloud.google.com/storage/aws-simple-migration),
 the following S3 settings also apply when uploading files to GCS. For more detailed descriptions of these settings,
-see the documentation for the [S3 extension](/docs/extensions/s3).
+see the documentation for the [S3 extension](/extensions/s3).
 
 | Option name |
 |----------|
@@ -86,4 +86,4 @@ TO 'gcs://ryugraph-datasets/saved/location.parquet';
 
 Scanning the same file multiple times can be slow and redundant.
 To avoid this, you can locally cache remote files to improve performance for repeated scans.
-See the [local cache](/docs/extensions/httpfs#local-cache) section for more details.
+See the [local cache](/extensions/httpfs#local-cache) section for more details.

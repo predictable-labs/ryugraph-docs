@@ -16,7 +16,7 @@ be rendered in 3 possible ways.
 
 First, query results can be rendered as a graph view as shown below.
 
-<img src="/docs/img/visualization/query-result-graph-view.png" />
+<img src="/img/visualization/query-result-graph-view.png" />
 
 There is a side panel in the graph view, which you can open and close to see the properties of
 individual nodes and relationships you click on or hover over. The graph view is enabled
@@ -29,12 +29,12 @@ in the `RETURN` statement is a node, you will get by default a graph view.
 Second, query results can be output as a table as shown below by clicking the table icon on the left-hand
 side of a canvas.
 
-<img src="/docs/img/visualization/query-result-table-view.png" />
+<img src="/img/visualization/query-result-table-view.png" />
 
 Finally, query results can be output in JSON format as shown below by clicking the `</>` icon on the
 left-hand side of a canvas.
 
-<img src="/docs/img/visualization/query-result-json-view.png" />
+<img src="/img/visualization/query-result-json-view.png" />
 
 ## Inspect node and relationship properties
 
@@ -49,7 +49,7 @@ in a box that appears over that node or relationship. The box disappears if the 
 the bounds of the entity. This mode is useful for a quick, cursory glance of a node's properties as
 you're inspecting the graph at a high level.
 
-<img src="/docs/img/visualization/expand-hover-view.png" />
+<img src="/img/visualization/expand-hover-view.png" />
 
 ### Expand right sidebar
 
@@ -57,7 +57,7 @@ For a full view of a node or relationship's property values, you can click on it
 the right side, which displays the property values in full, which is useful to gain a deeper understanding
 of the data, including which field is the primary key (if it is a node).
 
-<img src="/docs/img/visualization/expand-sidebar.png" />
+<img src="/img/visualization/expand-sidebar.png" />
 
 ## Query progress
 
@@ -72,7 +72,7 @@ The progress bar is not enabled by default. To enable the progress bar, use the 
 CALL progress_bar=true;
 ```
 
-To further configure the progress bar, see the [configuration](/docs/cypher/configuration) section.
+To further configure the progress bar, see the [configuration](/cypher/configuration) section.
 
 ## AI query generation
 
@@ -81,10 +81,10 @@ APIs to generate Cypher queries from natural language.
 
 ### OpenAI models
 
-To use OpenAI LLMs, navigate to the "Query Generation Options" section in the [settings](/docs/visualization/ryugraph-explorer/settings-panel/) page,
+To use OpenAI LLMs, navigate to the "Query Generation Options" section in the [settings](/visualization/ryugraph-explorer/settings-panel/) page,
 and select the desired OpenAI model. Copy-paste your OpenAI API key into API key field as follows:
 
-<img src="/docs/img/visualization/ai-query-2.png" />
+<img src="/img/visualization/ai-query-2.png" />
 
 ### OpenAI-compatible endpoints
 
@@ -93,7 +93,7 @@ To use endpoints like these, select the "OpenAI-compatible endpoint" option in t
 For open-source models, no API key is needed. The screenshot below shows the settings for using Ollama with the `gemma3:27b` model
 for query generation.
 
-<img src="/docs/img/visualization/ai-query-1.png" />
+<img src="/img/visualization/ai-query-1.png" />
 
 :::note[Note]
 If you're using Docker Desktop, you may need to enable host networking to be able to access your locally running Ollama server

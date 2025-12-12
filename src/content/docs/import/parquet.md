@@ -3,7 +3,7 @@ title: Import Parquet
 description: Bulk import data from Apache Parquet columnar files into Ryugraph node and relationship tables using COPY FROM.
 ---
 
-[Apache Parquet](https://Parquet.apache.org/docs/) is an open source, column-oriented persistent storage format
+[Apache Parquet](https://Parquet.apache.org/) is an open source, column-oriented persistent storage format
 designed for efficient data storage and retrieval. Ryugraph supports bulk data import from Parquet files
 using the `COPY FROM` command. You can use `COPY FROM` to import data into an empty table or to append data to an existing table.
 
@@ -93,4 +93,4 @@ COPY User FROM ["User0.parquet", "User1.parquet", "User2.parquet"]
 
 ## Ignore erroneous rows
 
-See the [Ignore erroneous rows](/docs/import#ignore-erroneous-rows) section for more details.
+See the [Ignore erroneous rows](/import#ignore-erroneous-rows) section for more details.

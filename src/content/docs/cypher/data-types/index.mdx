@@ -131,7 +131,7 @@ Error: Overflow exception: To Decimal Cast Failed: 127.300000 is not in DECIMAL(
 | 16 bytes | signed sixteen-byte integer
 
 The data type `UUID` stores Universally Unique Identifiers (UUID) as defined by RFC 4122,
-ISO/IEC 9834-8:2005, and related standards. Ryugraph follows [PostgreSQL's implementation](https://www.postgresql.org/docs/13/datatype-uuid.html)
+ISO/IEC 9834-8:2005, and related standards. Ryugraph follows [PostgreSQL's implementation](https://www.postgresql.org/13/datatype-uuid.html)
 for the `UUID` format.
 
 Example:
@@ -296,7 +296,7 @@ ryugraph> RETURN timestamp("1970-01-01 00:00:00.004666") as x;
 | 4 bytes | date/time difference | DURATION
 
 `INTERVAL` consists of multiple date parts and represents the total time length of these date parts.
-Ryugraph follows [DuckDB's implementation](https://duckdb.org/docs/sql/data_types/interval) for the
+Ryugraph follows [DuckDB's implementation](https://duckdb.org/sql/data_types/interval) for the
 interval format.
 
 Example:
@@ -365,7 +365,7 @@ WITH {first:'Adam', last: 'Smith'} AS full_name
 RETURN struct_extract(full_name, 'first') AS first_name;
 ```
 
-Functions that work on `STRUCT`s can be found [here](/docs/cypher/expressions/struct-functions/).
+Functions that work on `STRUCT`s can be found [here](/cypher/expressions/struct-functions/).
 
 ## MAP
 
@@ -398,7 +398,7 @@ RETURN map([1, 2], ['a', 'b']) AS m;
 └────────────────────┘
 ```
 
-Functions that work on map objects can be found [here](/docs/cypher/expressions/map-functions/).
+Functions that work on map objects can be found [here](/cypher/expressions/map-functions/).
 
 ## UNION
 
@@ -438,7 +438,7 @@ MATCH (d:demo) RETURN d.b;
 └──────────────────────────────┘
 ```
 
-Functions that work on `UNION` data types can be found [here](/docs/cypher/expressions/union-functions/).
+Functions that work on `UNION` data types can be found [here](/cypher/expressions/union-functions/).
 
 ## BLOB
 
@@ -619,7 +619,7 @@ Ryugraph supports two list-like data types: (i) variable-length lists, simply ca
 
 <LinkCard
   title="How to work with LIST and ARRAY"
-  href="/docs/cypher/data-types/list-and-array/"
+  href="/cypher/data-types/list-and-array/"
   description="Example usage of LIST and ARRAY data types"
 />
 
@@ -627,7 +627,7 @@ Ryugraph supports two list-like data types: (i) variable-length lists, simply ca
 ## JSON
 
 :::note[Note]
-The JSON data type is not natively available in Ryugraph, and requires the [JSON extension](/docs/extensions/json)
+The JSON data type is not natively available in Ryugraph, and requires the [JSON extension](/extensions/json)
 :::
 
 Using the official `json` extension, you can model and operate on properties as JSON natively via the `JSON`
@@ -635,6 +635,6 @@ logical type, rather than as a string.
 
 <LinkCard
   title="How to work with JSON"
-  href="/docs/extensions/json#json-data-type/"
+  href="/extensions/json#json-data-type/"
   description="Example usage of JSON data type"
 />

@@ -18,11 +18,11 @@ It provides the following function:
 
 ## Usage
 
-Please see [Install an extension](/docs/extensions#install-an-extension) and [Load an extension](/docs/extensions#load-an-extension) first before getting started.
+Please see [Install an extension](/extensions#install-an-extension) and [Load an extension](/extensions#load-an-extension) first before getting started.
 
 ### Example dataset
 
-The following queries create an [example graph](/docs/cypher/query-clauses/example-database/) in Neo4j to demonstrate how this extension can be used.
+The following queries create an [example graph](/cypher/query-clauses/example-database/) in Neo4j to demonstrate how this extension can be used.
 Ensure Neo4j is running, either as Neo4j Desktop or in Docker, and run the following Cypher queries:
 
 ```cypher
@@ -58,7 +58,7 @@ Also add the following config lines to the `apoc.conf` file:
 apoc.export.file.enabled=true
 apoc.import.file.use_neo4j_config=false
 ```
-This [doc](https://neo4j.com/docs/operations-manual/current/configuration/file-locations/#neo4j-config) provides instructions on Neo4j's default conf file locations.
+This [doc](https://neo4j.com/operations-manual/current/configuration/file-locations/#neo4j-config) provides instructions on Neo4j's default conf file locations.
 The `apoc.conf` file may not exist in the `conf` directory, in which case, you would have to create a new one under the `conf` directory.
 
 If you're running Neo4j in Docker, you can use `-e NEO4J_apoc_export_file_enabled=true -e NEO4J_apoc_import_file_use__neo4j__config=false` to configure APOC.

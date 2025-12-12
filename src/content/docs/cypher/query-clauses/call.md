@@ -5,7 +5,7 @@ description: CALL clause is a reading clause used for executing schema functions
 
 The `CALL` clause is used for executing schema functions. This way of using `CALL` must be followed
 by other query clauses, such as `RETURN` or `YIELD` (see below for example usage). Note that the `CALL` clause
-defined here is different from the standalone [`CALL`](/docs/cypher/configuration) **statement** used for changing
+defined here is different from the standalone [`CALL`](/cypher/configuration) **statement** used for changing
 the database configuration.
 
 The following table lists the built-in schema functions you can use with the `CALL` clause:
@@ -20,10 +20,10 @@ The following table lists the built-in schema functions you can use with the `CA
 | `SHOW_CONNECTION('tableName')` | returns the source/destination nodes for a relationship/relgroup in the database             |
 | `SHOW_ATTACHED_DATABASES()` | returns the name, type of all attached databases                                             |
 | `SHOW_FUNCTIONS()` | returns all registered functions in the database                                             |
-| `SHOW_WARNINGS()` | returns the contents of the [Warnings Table](/docs/import#warnings-table-inspecting-skipped-rows) |
-| `CLEAR_WARNINGS()` | clears all warnings in the [Warnings Table](/docs/import#warnings-table-inspecting-skipped-rows)  |
+| `SHOW_WARNINGS()` | returns the contents of the [Warnings Table](/import#warnings-table-inspecting-skipped-rows) |
+| `CLEAR_WARNINGS()` | clears all warnings in the [Warnings Table](/import#warnings-table-inspecting-skipped-rows)  |
 | `TABLE_INFO('tableName')` | returns metadata information of the given table                                              |
-| `SHOW_OFFICIAL_EXTENSIONS` | returns all official [extensions](/docs/extensions) which can be installed by `INSTALL <extension_name>` |
+| `SHOW_OFFICIAL_EXTENSIONS` | returns all official [extensions](/extensions) which can be installed by `INSTALL <extension_name>` |
 | `SHOW_LOADED_EXTENSIONS` | returns all loaded extensions |
 | `SHOW_INDEXES` | returns all indexes built in the system |
 | `SHOW_PROJECTED_GRAPHS` | returns all existing projected graphs in the system |
@@ -178,11 +178,11 @@ CALL show_attached_databases() RETURN *;
 ### SHOW_WARNINGS
 
 `SHOW_WARNINGS` returns the contents of the
-[Warnings Table](/docs/import#warnings-table-inspecting-skipped-rows). This is a feature
-related to [ignoring errors](/docs/import#ignore-erroneous-rows) when running `COPY/LOAD FROM` statements to scan files.
-They will only be reported if the [`IGNORE_ERRORS`](/docs/import#ignore-erroneous-rows) setting is enabled.
+[Warnings Table](/import#warnings-table-inspecting-skipped-rows). This is a feature
+related to [ignoring errors](/import#ignore-erroneous-rows) when running `COPY/LOAD FROM` statements to scan files.
+They will only be reported if the [`IGNORE_ERRORS`](/import#ignore-erroneous-rows) setting is enabled.
 Note that the number of warnings that are stored is limited by the `warning_limit` parameter.
-See [configuration](/docs/cypher/configuration#configure-warning-limit) for more details on how to set the warning limit.
+See [configuration](/cypher/configuration#configure-warning-limit) for more details on how to set the warning limit.
 After `warning_limit` many warnings are stored, any new warnings generated will not be stored.
 
 | Column | Description | Type |
@@ -207,7 +207,7 @@ CALL show_warnings() RETURN *;
 ```
 
 ### CLEAR_WARNINGS
-If you would like to clear the contents of the [Warnings Table](/docs/import#warnings-table-inspecting-skipped-rows), you can run the `CLEAR_WARNINGS` function.
+If you would like to clear the contents of the [Warnings Table](/import#warnings-table-inspecting-skipped-rows), you can run the `CLEAR_WARNINGS` function.
 This function has no output.
 
 ```cypher
@@ -215,7 +215,7 @@ CALL clear_warnings();
 ```
 
 ### SHOW_OFFICIAL_EXTENSIONS
-If you would like to know all official [extensions](/docs/extensions) available in Ryugraph, you can run the `SHOW_OFFICIAL_EXTENSIONS` function.
+If you would like to know all official [extensions](/extensions) available in Ryugraph, you can run the `SHOW_OFFICIAL_EXTENSIONS` function.
 
 | Column | Description | Type |
 | ------ | ----------- | ---- |

@@ -4,10 +4,10 @@ description: MATCH is the clause where you define a graph pattern, i.e., a join 
 ---
 
 MATCH is the clause where you define a "graph pattern", i.e., a join of node or relationship records,
-to find in the database[^1]. MATCH is often accompanied by [WHERE](/docs/cypher/query-clauses/where/) (equivalent to SQL's WHERE clause)
+to find in the database[^1]. MATCH is often accompanied by [WHERE](/cypher/query-clauses/where/) (equivalent to SQL's WHERE clause)
 to define more predicates on the patterns that are matched.
 
-You can find the example dataset for this guide [here](/docs/cypher/query-clauses/example-database/).
+You can find the example dataset for this guide [here](/cypher/query-clauses/example-database/).
 
 ## Match nodes
 
@@ -230,7 +230,7 @@ in the pattern*. In the above query `a` and `c`'s labels are defined on the firs
 so you don't have to specify them on the right path (though you still can).
 
 ### Equality predicates on node/relationship properties
-The [WHERE](/docs/cypher/query-clauses/where/) clause is the main clause to specify arbitrary predicates on the nodes and relationships in your patterns (e.g., `a.age < b.age` in where `a` and `b` bind to `User` nodes). 
+The [WHERE](/cypher/query-clauses/where/) clause is the main clause to specify arbitrary predicates on the nodes and relationships in your patterns (e.g., `a.age < b.age` in where `a` and `b` bind to `User` nodes). 
 As a syntactic sugar, Cypher allows *equality predicates* to be matched on
 nodes and edges using the `{prop1 : value1, prop2 : value2, ...}` syntax. For example: 
 
@@ -432,7 +432,7 @@ RETURN b.name, COUNT(*);
 └─────────┴──────────────┘
 ```
 
-Our filter grammar is similar to that used by [Memgraph](https://memgraph.com/docs/memgraph/reference-guide/built-in-graph-algorithms). For example, in Cypher list comprehensions. The first variable represents intermediate relationships and the second one represents intermediate nodes. Currently Ryugraph only supports predicates that can be evaluated just on node (`n.age > 45`) or just on relationship (`r.since < 2022`) or conjunctive of such predicates (`n.age > 45 AND r.since < 2022`). Complex predicates that involves both node and relationship (`n.age > 45 OR r.since < 2022`) is not supported.
+Our filter grammar is similar to that used by [Memgraph](https://memgraph.com/memgraph/reference-guide/built-in-graph-algorithms). For example, in Cypher list comprehensions. The first variable represents intermediate relationships and the second one represents intermediate nodes. Currently Ryugraph only supports predicates that can be evaluated just on node (`n.age > 45`) or just on relationship (`r.since < 2022`) or conjunctive of such predicates (`n.age > 45 AND r.since < 2022`). Complex predicates that involves both node and relationship (`n.age > 45 OR r.since < 2022`) is not supported.
 
 ### Project properties of intermediate nodes/relationships
 You can project a subset of properties for the intermediate nodes and relationships that bind within a recursive
@@ -656,7 +656,7 @@ RETURN p1, p2;
 ```
 
 ### Extracting nodes and relationships from a path
-A named path has the logical data type [`RECURSIVE_REL`](/docs/cypher/data-types/#recursive_rel). You can access nodes and relationships within a named path through `nodes(p)` and `rels(p)` function calls.
+A named path has the logical data type [`RECURSIVE_REL`](/cypher/data-types/#recursive_rel). You can access nodes and relationships within a named path through `nodes(p)` and `rels(p)` function calls.
 
 ```cypher
 MATCH p = (a:User)-[:Follows*1..2]->(:User) 
@@ -674,7 +674,7 @@ RETURN nodes(p), (rels(p)[1]).since AS since;
 │ [{_ID: 0:0, _LABEL: User, name: Adam, age: 30},{_ID: 0:2, _LABEL: User, name:...    │ 2020    │
 └─────────────────────────────────────────────────────────────────────────────────────┴─────────┘
 ```
-More recursive relationship functions can be found [here](/docs/cypher/expressions/recursive-rel-functions/).
+More recursive relationship functions can be found [here](/cypher/expressions/recursive-rel-functions/).
 
 [^1]: `MATCH` is similar to the `FROM` clause of SQL, where the list of tables that need to be joined are specified. 
 [^2]: Max number of hop will be set to 30 if omitted. You can change the configuration through `SET` statement.

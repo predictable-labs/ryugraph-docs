@@ -14,7 +14,7 @@ best practices for concurrent connection handling.
 
 Ryugraph supports both **on-disk** and **in-memory** modes of operation.
 When operating under on-disk mode, your data and the underlying database files are stored in a
-local database, whereas under [in-memory](/docs/get-started#in-memory-database) mode,
+local database, whereas under [in-memory](/get-started#in-memory-database) mode,
 no data is persisted to disk.
 
 Throughout this documentation, let's suppose you open a Ryugraph database file that's on-disk, named
@@ -56,8 +56,8 @@ conn.execute("CREATE (a:Person {name: 'Alice'});")
 
 When working with in-memory databases, there are a few restrictions to keep in mind.
 - An in-memory database cannot be opened as `READ_ONLY` -- only `READ_WRITE` processes are allowed
-- When using the [httpfs](/docs/extensions/httpfs) extension, we do not support remote file caching for in-memory databases
-- [Attaching](/docs/extensions/attach) an in-memory database is not allowed
+- When using the [httpfs](/extensions/httpfs) extension, we do not support remote file caching for in-memory databases
+- [Attaching](/extensions/attach) an in-memory database is not allowed
 
 ## Understand concurrency
 
@@ -120,7 +120,7 @@ read or write queries. This is safe. Every read and write statement in Ryugraph 
 (either automatically or manually by you). Concurrent transactions that operate on the same database
 `example.ryugraph` are safely executed by Ryugraph's transaction manager (i.e., the transaction manager inside `db`),
 again as long as those transactions are issued by connections that were created from the same Database object.
-See the documentation on [transactions](/docs/cypher/transaction) for the transactional guarantees that Ryugraph provides.
+See the documentation on [transactions](/cypher/transaction) for the transactional guarantees that Ryugraph provides.
 
 ## Example scenarios
 
@@ -132,7 +132,7 @@ that opens the `example.ryugraph` database. Within this process, you can create 
 can execute queries that can read and write to the database, which will be handled safely
 by Ryugraph's transaction manager. Pictorially, this scenario looks as follows:
 
-<img src="/docs/img/concurrency/ryugraph-concurrency-1.svg" width="400"/>
+<img src="/img/concurrency/ryugraph-concurrency-1.svg" width="400"/>
 
 For simplicity, in the above image queries
 from `conn1` and `conn2` are executed sequentially but they could be running concurrently as well.
@@ -146,7 +146,7 @@ Since the connections and queries are read-only, none of the queries can change 
 Therefore, even though the queries are coming
 from connections from different Database objects, this is safe and allowed.
 
-<img src="/docs/img/concurrency/ryugraph-concurrency-2.svg" />
+<img src="/img/concurrency/ryugraph-concurrency-2.svg" />
 
 If you're interested in running multiple processes that can read and write to the same database, see the next section.
 
@@ -170,7 +170,7 @@ one process that creates a `READ_WRITE` Database object. To enable you to get up
 we provide a REST-style [Ryugraph API server](https://github.com/predictable-labs/api-server) powered by Express.js.
 Pictorially, this design pattern looks as follows:
 
-<img src="/docs/img/concurrency/ryugraph-concurrency-3.svg" />
+<img src="/img/concurrency/ryugraph-concurrency-3.svg" />
 
 :::caution[Note]
 There are potential performance implications of executing queries via a REST API server, because the HTTP
@@ -234,5 +234,5 @@ An in-memory database is stored in memory and not on disk. This means that the d
 and the data will be lost when the process that created the database is terminated, so without a `READ_WRITE` process,
 in-memory databases won't have any data to operate on.
 
-See the [getting started](/docs/get-started#in-memory-database) section for more details on how to create
+See the [getting started](/get-started#in-memory-database) section for more details on how to create
 and work with in-memory databases in your client API of choice.

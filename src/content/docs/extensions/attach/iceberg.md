@@ -8,7 +8,7 @@ Iceberg is an open-source table format originally developed at Netflix for large
 
 ## Usage
 
-Please see [Install an extension](/docs/extensions#install-an-extension) and [Load an extension](/docs/extensions#load-an-extension) first before getting started.
+Please see [Install an extension](/extensions#install-an-extension) and [Load an extension](/extensions#load-an-extension) first before getting started.
 
 ### Example dataset
 
@@ -121,7 +121,7 @@ Ryugraph also supports scanning and copying Iceberg tables hosted on S3.
 
 #### Configure the S3 connection
 
-Before reading and writing from S3, you have to configure the connection using a [CALL](/docs/cypher/configuration) statement.
+Before reading and writing from S3, you have to configure the connection using a [CALL](/cypher/configuration) statement.
 ```cypher
 CALL <option_name>='<option_value>'
 ```

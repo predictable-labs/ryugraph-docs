@@ -8,7 +8,7 @@ import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 There are multiple ways to import data in Ryugraph. The only prerequisite for inserting data
 into a database is that you first create a graph schema, i.e., the structure of your node and relationship tables.
 
-For small graphs (a few thousand nodes), the `CREATE` and `MERGE` [Cypher clauses](/docs/cypher/data-manipulation-clauses)
+For small graphs (a few thousand nodes), the `CREATE` and `MERGE` [Cypher clauses](/cypher/data-manipulation-clauses)
 can be used to insert nodes and
 relationships. These are similar to SQL's `INSERT` statements, but bear in mind that they are slower than the bulk import
 options shown below. The `CREATE`/`MERGE` clauses are intended to do small additions or updates on a sporadic basis.
@@ -23,38 +23,38 @@ The following sections show how to bulk import data using `COPY FROM` on various
 
     <LinkCard
     title="Copy from CSV"
-    href="/docs/import/csv/"
+    href="/import/csv/"
     />
 
     <LinkCard
     title="Copy from Parquet"
-    href="/docs/import/parquet/"
+    href="/import/parquet/"
     />
 
     <LinkCard
     title="Copy from NumPy"
-    href="/docs/import/npy/"
+    href="/import/npy/"
     />
 
     <LinkCard
     title="Copy from subquery"
-    href="/docs/import/copy-from-subquery/"
+    href="/import/copy-from-subquery/"
     />
 
     <LinkCard
     title="Copy from DataFrame"
-    href="/docs/import/copy-from-dataframe/"
+    href="/import/copy-from-dataframe/"
     />
 
     <LinkCard
     title="Copy from JSON"
-    href="/docs/extensions/json#copy-json-files-to-a-table/"
+    href="/extensions/json#copy-json-files-to-a-table/"
     />
 
 </CardGrid>
 
 :::caution[Note]
-Similar to the [LOAD FROM](/docs/cypher/query-clauses/load-from/) clause, the `COPY FROM` clause determines the file format based on the file extension if the `file_format` option is not provided. Alternatively, the `file_format` option can be used in the `COPY FROM` clause to explicitly specify the file format.
+Similar to the [LOAD FROM](/cypher/query-clauses/load-from/) clause, the `COPY FROM` clause determines the file format based on the file extension if the `file_format` option is not provided. Alternatively, the `file_format` option can be used in the `COPY FROM` clause to explicitly specify the file format.
 
 Example: To copy from a file ending with an arbitrary extension like `.dsv`, use the `file_format = 'csv'` option to explicitly tell Ryugraph to treat the file as a `CSV` file.
 ```cypher
@@ -150,7 +150,7 @@ When `IGNORE_ERRORS` is set to `true`, Ryugraph will skip any rows that have err
 This has some performance costs, so if you think your input files are clean, we recommend keeping `IGNORE_ERRORS` as `false`.
 :::
 
-Here is an example of using `IGNORE_ERRORS` when [reading from a CSV file](/docs/import/csv/).
+Here is an example of using `IGNORE_ERRORS` when [reading from a CSV file](/import/csv/).
 Consider the following `User` node table:
 
 ```cypher
@@ -193,7 +193,7 @@ lifetime of a database connection. You can inspect the contents of this table, e
 about the malformed rows, or clear this table.
 
 For example, to see the warning messages generated about the malformed line when importing `user.csv` using `COPY FROM` above,
-you can run the [`SHOW_WARNINGS`](/docs/cypher/query-clauses/call/#show_warnings) function:
+you can run the [`SHOW_WARNINGS`](/cypher/query-clauses/call/#show_warnings) function:
 
 ```cypher
 CALL show_warnings() RETURN *;
@@ -208,7 +208,7 @@ CALL show_warnings() RETURN *;
 └──────────┴─────────────────────────────────────────────────────────────────────────────┴───────────┴─────────────┴────────────────────────┘
 ```
 
-At any point in time you can also call the [`CLEAR_WARNINGS`](/docs/cypher/query-clauses/call/#clear_warnings) function to clear the Warnings table.
+At any point in time you can also call the [`CLEAR_WARNINGS`](/cypher/query-clauses/call/#clear_warnings) function to clear the Warnings table.
 
 ```cypher
 CALL clear_warnings();
@@ -229,7 +229,7 @@ CALL show_warnings() RETURN *;
 ```
 
 By default, Ryugraph stores a limited number of warnings per connection, determined by the `warning_limit` connection configuration parameter.
-You can change this configuration as follows (see the [Connection Configuration](/docs/cypher/configuration#connection-configuration) section for more details):
+You can change this configuration as follows (see the [Connection Configuration](/cypher/configuration#connection-configuration) section for more details):
 ```cypher
 CALL warning_limit=1024;
 ```

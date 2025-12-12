@@ -5,7 +5,7 @@ description: Developer guide for building Ryugraph from source code with CMake, 
 
 :::caution[Note]
 This page is intended for developers who want to build Ryugraph from source. If you are a user of Ryugraph,
-please refer to the [installation guide](https://ryugraphdb.github.io/docs/installation) for downloading pre-built binaries for your platform.
+please refer to the [installation guide](https://ryugraphdb.github.io/installation) for downloading pre-built binaries for your platform.
 :::
 
 To build from source code, Ryugraph requires CMake (`>=3.15`), Python (`>=3.9`), and a compiler that supports C++20. The minimum supported versions of C++ compilers are GCC 12, Clang 18, and MSVC 19.20. The preferred compiler on Linux is GCC; on macOS, Apple Clang; and on Windows, MSVC. On Linux, Clang is also tested. Other compilers that support C++20 may also work, but are not tested.
@@ -105,7 +105,7 @@ make release NUM_THREADS=$env:NUMBER_OF_PROCESSORS
 make test NUM_THREADS=X
 ```
 
-For additional information regarding the tests, please refer to the documentation for [Testing Framework](/docs/developer-guide/testing-framework).
+For additional information regarding the tests, please refer to the documentation for [Testing Framework](/developer-guide/testing-framework).
 
 ### Increase `ulimit` for running tests
 
