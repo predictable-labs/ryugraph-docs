@@ -7,13 +7,13 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 The `json` extension adds support for `JSON` objects, including a set of functions for JSON
 access and manipulation, scanning from, and copying to JSON files. Using this extension, you can
-interact with JSON files using [`LOAD FROM`](/docs/cypher/query-clauses/load-from/),
-[`COPY FROM`](/docs/import/copy-from-json), and [`COPY TO`](/docs/export/json/), similar to how you would
+interact with JSON files using [`LOAD FROM`](/cypher/query-clauses/load-from/),
+[`COPY FROM`](/import/copy-from-json), and [`COPY TO`](/export/json/), similar to how you would
 with CSV files.
 
 ## Usage
 
-Please see [Install an extension](/docs/extensions#install-an-extension) and [Load an extension](/docs/extensions#load-an-extension) first before getting started.
+Please see [Install an extension](/extensions#install-an-extension) and [Load an extension](/extensions#load-an-extension) first before getting started.
 
 ### Example dataset
 
@@ -319,7 +319,7 @@ COPY HAS_CONDITION FROM 'has_condition.json';
 
 We obtain the following graph:
 
-<img src="/docs/img/json-extension/patient_1.png" />
+<img src="/img/json-extension/patient_1.png" />
 
 Any nested fields are ingested into the graph as STRUCTs. We can query on these nested fields as shown
 below:
@@ -413,7 +413,7 @@ how it's done in CSV.
 
 We now obtain the following graph:
 
-<img src="/docs/img/json-extension/patient_2.png" />
+<img src="/img/json-extension/patient_2.png" />
 
 
 ### Copy query results to JSON files
@@ -634,7 +634,7 @@ RETURN cast('{"name": "Alicia", "age": 28}' AS JSON);
 
 :::note
 `cast` is a general purpose function that can be used to cast to types other than `JSON`.
-See [Casting](/docs/cypher/expressions/casting/) for more details.
+See [Casting](/cypher/expressions/casting/) for more details.
 :::
 
 ##### `json_object(key:STRING, value:ANY, ...) -> JSON`

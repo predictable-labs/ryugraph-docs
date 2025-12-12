@@ -44,4 +44,4 @@ specified in the same order as they are defined in the DDL.
 
 ## Ignore erroneous rows
 
-See the [Ignore erroneous rows](/docs/import#ignore-erroneous-rows) section for more details.
+See the [Ignore erroneous rows](/import#ignore-erroneous-rows) section for more details.

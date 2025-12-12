@@ -7,7 +7,7 @@ Network analysis is a field of data science and graph theory focused on understa
 
 When working with Ryugraph, you can run graph algorithms in one of two ways:
 
-1. `algo` extension: Run graph algorithms natively in Ryugraph via the [algo extension](/docs/extensions/algo).
+1. `algo` extension: Run graph algorithms natively in Ryugraph via the [algo extension](/extensions/algo).
 2. `networkx`: Use the [NetworkX](https://networkx.org/documentation/stable/reference/index.html) library
 in Python to run almost any graph algorithm on a Ryugraph subgraph.
 
@@ -98,10 +98,10 @@ Merged 3384 scholar nodes into the database
 Merged 5657 mentorship relationships into the database
 ```
 
-The resulting graph can be visualized using [Ryugraph Explorer](/docs/visualization/ryugraph-explorer),
+The resulting graph can be visualized using [Ryugraph Explorer](/visualization/ryugraph-explorer),
 and shows rich connections between scholars who mentored one another.
 
-<img src="/docs/img/graph-algorithms/mentorship-graph.png" />
+<img src="/img/graph-algorithms/mentorship-graph.png" />
 
 Now that you've loaded the mentorship graph, you're ready to run graph algorithms on it!
 
@@ -126,7 +126,7 @@ conn.execute("INSTALL algo; LOAD algo;")
 #### Project a subgraph
 
 When using the `algo` extension in Ryugraph, graph algorithms run
-on a [projected subgraph](/docs/extensions/algo/#projected-graphs).
+on a [projected subgraph](/extensions/algo/#projected-graphs).
 
 ```py
 conn.execute("CALL project_graph('MentorshipGraph', ['Scholar'], ['MENTORED']);")
@@ -212,7 +212,7 @@ RETURN *
 LIMIT 10;
 ```
 
-<img src="/docs/img/graph-algorithms/pagerank-result.png" />
+<img src="/img/graph-algorithms/pagerank-result.png" />
 
 Adam Riess, who has the highest PageRank score, has notable academic ancestors such as Kip Thorne,
 John Wheeler, Niels Bohr, going all the way back to Ernest Rutherford and J.J. Thomson!

@@ -11,7 +11,7 @@ in this section. Note that as far as possible, Ryugraph tries to follow openCyph
 Unlike Neo4j, Ryugraph requires a schema to be defined before any data can be inserted into the database
 (we call this the "structured property graph model"). The schema provides a logical grouping of node and
 relationship tables, along with their associated properties and data types that define the structure of
-the graph database. See our [DDL](/docs/cypher/data-definition/create-table/) docs for more information. 
+the graph database. See our [DDL](/cypher/data-definition/create-table/) docs for more information. 
 
 ## Clauses
 
@@ -47,7 +47,7 @@ Ryugraph also extends Neo4j's variable length to support filter inside the varia
 
 To run algorithms like (all) shortest path, simply add `SHORTEST` or `ALL SHORTEST` between the kleene star and lower bound. For example,  `MATCH (n)-[r* SHORTEST 1..10]->(m)`. It is recommended to use `SHORTEST` if paths are not needed in the use case.
 
-More information can be found in the [MATCH](/docs/cypher/query-clauses/match/) documentation page.
+More information can be found in the [MATCH](/cypher/query-clauses/match/) documentation page.
 
 ### REMOVE
 
@@ -69,17 +69,17 @@ Filter on node or relationship labels is not supported, e.g. `MATCH (n) WHERE n:
 
 ### Others
 
-Any `SHOW XXX` clauses become a function call in Ryugraph. For example, `SHOW FUNCTIONS` in Neo4j is equivalent to `CALL show_functions() RETURN *` in Ryugraph. For more information, see the [functions](/docs/cypher/query-clauses/call/) page.
+Any `SHOW XXX` clauses become a function call in Ryugraph. For example, `SHOW FUNCTIONS` in Neo4j is equivalent to `CALL show_functions() RETURN *` in Ryugraph. For more information, see the [functions](/cypher/query-clauses/call/) page.
 
 ## Subqueries
 
-Ryugraph supports `EXISTS` and `COUNT` subquery. See [Subqueries](/docs/cypher/subquery) for more information.
+Ryugraph supports `EXISTS` and `COUNT` subquery. See [Subqueries](/cypher/subquery) for more information.
 
 `CALL <subquery>` is not supported.
 
 ## Data Types
 
-Ryugraph follows the Postgres typing system. For `LIST` type, all elements should be of the same type. For `MAP` type, all keys should be of the same type and all values should be of the same type. For more information, see [data types](/docs/cypher/data-types).
+Ryugraph follows the Postgres typing system. For `LIST` type, all elements should be of the same type. For `MAP` type, all keys should be of the same type and all values should be of the same type. For more information, see [data types](/cypher/data-types).
 
 ## Functions
 

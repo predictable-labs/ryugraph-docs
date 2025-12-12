@@ -12,10 +12,10 @@ files. To get started, click on the "Import" tab on the top right.
 You can load files from your local system with the widget available in the import panel.
 The primary requirement is that the files be organized into node and relationship files. Node files
 are files that contain data for nodes, and relationship files are files that contain data for relationships.
-See the documentation on [importing from files](/docs/import/) to learn about the structure of node and relationship files.
+See the documentation on [importing from files](/import/) to learn about the structure of node and relationship files.
 The supported formats for import are CSV and Parquet.
 
-<img src="/docs/img/visualization/import-panel-intro.png" />
+<img src="/img/visualization/import-panel-intro.png" />
 
 Either drag and drop your desired files into the drop zone, or click "Browse Files" to
 multi-select files from your local file system. When you load the files, they will
@@ -23,7 +23,7 @@ be "sniffed" (i.e., their headers parsed and their overall structure validated).
 Once file sniffing is successful, you will be taken to the file setup page, which looks like the
 following:
 
-<img src="/docs/img/visualization/import-panel-file-setup.png" />
+<img src="/img/visualization/import-panel-file-setup.png" />
 
 ## File setup
 
@@ -37,7 +37,7 @@ If your CSV file doesn't contain a header row, Ryugraph cannot make assumptions 
 or, for node tables, which of the columns is the primary key column. In such cases, you will need to
 expand the table's options by clicking on the downward arrow to manually specify the column names.
 
-<img src="/docs/img/visualization/import-panel-header-detection.png" />
+<img src="/img/visualization/import-panel-header-detection.png" />
 
 In this example, we specify the column names of the `city.csv` file as `city` and `population`,
 and its primary key column is the `city` column. For the `user.csv` file, we specify the column names
@@ -47,9 +47,9 @@ as `name` and `age`, and the primary key column as `name`.
 
 CSV import options can be specified, such as custom quote characters, escape characters, delimiters, etc.
 To do this, expand the table's options and click on "Configure CSV format". The options are identical
-to those available in the [CSV import](/docs/import/csv/) section of the documentation.
+to those available in the [CSV import](/import/csv/) section of the documentation.
 
-<img src="/docs/img/visualization/import-panel-csv-config.png" />
+<img src="/img/visualization/import-panel-csv-config.png" />
 
 ### Step 1: Choose node and relationship files
 
@@ -95,14 +95,14 @@ button to confirm execution.
 
 Upon success, this will look as follows:
 
-<img src="/docs/img/visualization/import-panel-success.png" />
+<img src="/img/visualization/import-panel-success.png" />
 
 You can head over to the Schema tab to see the graph schema that was created from the imported data.
 
-<img src="/docs/img/visualization/schema-panel.png" />
+<img src="/img/visualization/schema-panel.png" />
 
 That's it! You can now begin querying the data by heading over to the query editor in the
-[query panel](/docs/visualization/ryugraph-explorer/query-panel/).
+[query panel](/visualization/ryugraph-explorer/query-panel/).
 
 ## Troubleshooting
 

@@ -16,7 +16,7 @@ process.env.ASTRO_TELEMETRY_DISABLED = '1';
 // https://astro.build/config
 export default defineConfig({
     site,
-    base: "/docs/",
+    base: "/",
     server: {
         host: '0.0.0.0',
         port: 4321
@@ -35,7 +35,7 @@ export default defineConfig({
     integrations: [
         sitemap(),
         starlight({
-            favicon: '/docs/img/favicon.ico',
+            favicon: '/img/favicon.ico',
             title: 'RyuGraph',
             social: {
                 github: 'https://github.com/predictable-labs/ryugraph',
@@ -101,7 +101,7 @@ export default defineConfig({
                 },
                 {
                     tag: "script",
-                    attrs: { src: "/docs/remove-prompt.js", type: "text/javascript" }
+                    attrs: { src: "/remove-prompt.js", type: "text/javascript" }
                 },
 
             ],

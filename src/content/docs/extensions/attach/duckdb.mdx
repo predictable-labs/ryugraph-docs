@@ -3,11 +3,11 @@ title: DuckDB extension
 description: Attach to DuckDB databases for seamless data scanning and importing with comprehensive type mapping support.
 ---
 
-The `duckdb` extension allows you to [attach](/docs/extensions/attach/rdbms) DuckDB databases to Ryugraph.
+The `duckdb` extension allows you to [attach](/extensions/attach/rdbms) DuckDB databases to Ryugraph.
 
 ## Usage
 
-Please see [Install an extension](/docs/extensions#install-an-extension) and [Load an extension](/docs/extensions#load-an-extension) first before getting started.
+Please see [Install an extension](/extensions#install-an-extension) and [Load an extension](/extensions#load-an-extension) first before getting started.
 
 ### Example DuckDB database
 
@@ -52,7 +52,7 @@ ATTACH 'university.db' AS uw (dbtype duckdb);
 
 You can also attach a remote DuckDB database hosted on S3.
 
-First, configure the [S3 connection](/docs/extensions/s3#configure-the-connection).
+First, configure the [S3 connection](/extensions/s3#configure-the-connection).
 
 Then, attach the database using an S3 URL:
 

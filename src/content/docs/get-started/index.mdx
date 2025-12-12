@@ -92,7 +92,7 @@ and analysis on small datasets, without persisting the data to disk.
 
 ## Quick start
 
-Ensure that you have [installed](/docs/installation/) Ryugraph using the CLI or your preferred client API.
+Ensure that you have [installed](/installation/) Ryugraph using the CLI or your preferred client API.
 Also download the example CSV files [from our GitHub repo](https://github.com/predictable-labs/ryugraph/tree/master/dataset/demo-db/csv).
 
 ```bash
@@ -237,7 +237,7 @@ shape: (4, 3)
 
 **Arrow Table**
 
-You can also use the [PyArrow](https://arrow.apache.org/docs/python/index.html) library to work with
+You can also use the [PyArrow](https://arrow.apache.org/python/index.html) library to work with
 Arrow Tables in Python. This assumes that `pyarrow` is installed in your environment. This
 approach is useful when you need to interoperate with other systems that use Arrow as a backend.
 In fact, the `get_as_pl()` method shown above for Polars materializes a `pyarrow.Table` under the hood.

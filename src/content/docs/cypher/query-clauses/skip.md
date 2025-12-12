@@ -3,11 +3,11 @@ title: Skip
 description: SKIP controls the number of tuples to skip from the start of the query result.
 ---
 
-`SKIP` controls the number of tuples to skip from the start of the query result. It is often used within an [ORDER BY](/docs/cypher/query-clauses/order-by/)
+`SKIP` controls the number of tuples to skip from the start of the query result. It is often used within an [ORDER BY](/cypher/query-clauses/order-by/)
 clause to skip the top k tuples from the query result.
 Note: SKIP accepts any expression that can be evaluated to an integer.
 
-We will use the example database for demonstration, whose schema and data import commands are given [here](/docs/cypher/query-clauses/example-database/).
+We will use the example database for demonstration, whose schema and data import commands are given [here](/cypher/query-clauses/example-database/).
 
 For example, the following query skips the 2 youngest users
 and returns the rest of the users' ages.

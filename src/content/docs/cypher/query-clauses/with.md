@@ -9,7 +9,7 @@ two very common cases of using WITH are: (1) to compute a numeric result, often 
 that can be used as a predicate in the following parts; and (2) performing a "top-k" computation on 
 some query, before performing other querying on those top-k. We give examples of each.
 
-We will use the example database for demonstration, whose schema and data import commands are given [here](/docs/cypher/query-clauses/example-database/).
+We will use the example database for demonstration, whose schema and data import commands are given [here](/cypher/query-clauses/example-database/).
 
 ### Using WITH for aggregations
 The following query returns all users whose ages are greater than the average age of users in the database. This

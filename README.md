@@ -43,7 +43,7 @@ Inside of this Astro + Starlight project, there exist the following folders and 
 └── tsconfig.json
 ```
 
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed
+Starlight looks for `.md` or `.mdx` files in the `src/content/` directory. Each file is exposed
 as a route based on its file name.
 
 > [!NOTE]

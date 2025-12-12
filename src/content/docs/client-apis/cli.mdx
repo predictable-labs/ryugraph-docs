@@ -4,8 +4,8 @@ description: Through the CLI, you can issue Cypher queries or call shell command
 ---
 
 Ryu provides a CLI shell through which you can issue Cypher queries or `CALL` commands to query
-metadata. See the [installation](/docs/installation/) docs for instructions on how
-to install the CLI and the [quick start](/docs/get-started) page for its basic usage.
+metadata. See the [installation](/installation/) docs for instructions on how
+to install the CLI and the [quick start](/get-started) page for its basic usage.
 
 ## Start the shell
 
@@ -42,7 +42,7 @@ ryugraph>
 ```
 ## Shell commands
 
-Once you start the shell, you can issue Cypher queries as shown in the [get started](/docs/get-started)
+Once you start the shell, you can issue Cypher queries as shown in the [get started](/get-started)
 section. List all available shell commands by running `ryugraph -h`.
 
 ```bash
@@ -102,7 +102,7 @@ ryugraph> :help
     Note: you can change and see several system configurations, such as num-threads,
           timeout, and progress_bar using Cypher CALL statements.
           e.g. CALL THREADS=5; or CALL current_setting('threads') return *;
-          See: https://ryugraphdb.github.io/docs/cypher/configuration
+          See: https://ryugraphdb.github.io/cypher/configuration
 ```
 
 #### `:clear`
@@ -157,7 +157,7 @@ ryugraph> CREATE NODE TABLE
 #### `:highlight [on|off]`
 Toggle syntax highlighting on or off. The default is `on`. When enabled, the shell will highlight Cypher keywords,
 constants and literals, syntax errors, and comments. Error highlighting and multiline comment highlighting are not available in singleline mode.
-![](/docs/img/cli/highlighting.png)
+![](/img/cli/highlighting.png)
 
 #### `:render_errors [on|off]`
 Toggle error highlighting on or off. The default is `on`. When enabled, the shell will highlight syntax errors in red. In particular,
@@ -213,7 +213,7 @@ the number of pipelines that have been executed (each query is broken down into 
 as well as the percentage of the data processed in a pipeline. This gives an estimate of how much of a pipeline
 has been executed.
 
-![](/docs/img/cli/progress-bar.gif)
+![](/img/cli/progress-bar.gif)
 
 The progress bar is not enabled by default. To enable the progress bar, use the following command:
 
@@ -221,7 +221,7 @@ The progress bar is not enabled by default. To enable the progress bar, use the 
 CALL progress_bar=true;
 ```
 
-To further configure the progress bar, see the [configuration](/docs/cypher/configuration) section.
+To further configure the progress bar, see the [configuration](/cypher/configuration) section.
 
 ## Output modes
 The `:mode [mode]` command allows you to change the appearance of the tables returned by queries.
